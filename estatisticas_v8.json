@@ -1,0 +1,2747 @@
+{
+  "versao": "v8",
+  "fontes": {
+    "extracao_triagem_v4.csv": {
+      "linhas": 501,
+      "ids": "E01-E505 exceto E89-E92 (Grupo B provisório, fora do corpus)"
+    }
+  },
+  "itens": {
+    "1_corpus_por_base_origem": {
+      "total": 501,
+      "nucleo_pubmed_65": 65,
+      "novos_total": 436,
+      "regra_novos": "501 - 65 (núcleo) = 436, em todo o relatório",
+      "por_base": {
+        "ACM (proxy OpenAlex, suplementar)": 31,
+        "IEEE Xplore (busca nativa 1.626, 06/12/2026)": 345,
+        "IEEE Xplore (v2, fora dos 608)": 1,
+        "IEEE Xplore (via Crossref top-relevancia, 608/1.626)": 25,
+        "IEEE Xplore (via Crossref, fora dos 1.626; origem verificada)": 10,
+        "LILACS (BVS, 06/12/2026)": 3,
+        "PubMed (busca principal, 21/08/2026)": 65,
+        "PubMed (redo T1, 06/12/2026)": 19,
+        "SciELO/LILACS (SciELO)": 2
+      },
+      "por_origem": {
+        "monografia, Apêndice A/B": 65,
+        "v3 (redo PubMed/SciELO/IEEE/ACM)": 78,
+        "v4 triagem por resumo (LILACS)": 3,
+        "v4 triagem por resumo (absent26)": 10,
+        "v4 triagem por resumo (amb)": 72,
+        "v4 triagem por resumo (ja51)": 40,
+        "v4 triagem por resumo (prov1)": 121,
+        "v4 triagem por resumo (prov2)": 112
+      },
+      "ieee_total_no_corpus": 381,
+      "ieee_total_decomposicao": {
+        "busca_nativa_1626": 345,
+        "via_crossref_36": 36,
+        "via_crossref_ids": [
+          "E100",
+          "E101",
+          "E102",
+          "E103",
+          "E104",
+          "E105",
+          "E106",
+          "E107",
+          "E108",
+          "E109",
+          "E110",
+          "E111",
+          "E112",
+          "E113",
+          "E114",
+          "E115",
+          "E116",
+          "E493",
+          "E494",
+          "E495",
+          "E496",
+          "E497",
+          "E498",
+          "E499",
+          "E500",
+          "E501",
+          "E502",
+          "E68",
+          "E69",
+          "E93",
+          "E94",
+          "E95",
+          "E96",
+          "E97",
+          "E98",
+          "E99"
+        ]
+      },
+      "novos_por_bloco": {
+        "redo_pubmed_19": 19,
+        "scielo_2": 2,
+        "acm_31": 31,
+        "ieee_nativo_345": 345,
+        "ieee_via_crossref_36": 36,
+        "lilacs_3": 3
+      },
+      "doenca": {
+        "Dengue": 119,
+        "Influenza": 46,
+        "Múltiplas": 16,
+        "COVID-19": 320
+      },
+      "doenca_pct": {
+        "Dengue": 23.8,
+        "Influenza": 9.2,
+        "Múltiplas": 3.2,
+        "COVID-19": 63.9
+      }
+    },
+    "2_niveis_evidencia": {
+      "texto_completo_n": 89,
+      "so_resumo_n": 412,
+      "soma": 501,
+      "texto_completo_por_origem": {
+        "monografia, Apêndice A/B": 65,
+        "v3 (redo PubMed/SciELO/IEEE/ACM)": 24
+      },
+      "so_resumo_por_origem": {
+        "v3 (redo PubMed/SciELO/IEEE/ACM)": 54,
+        "v4 triagem por resumo (prov1)": 121,
+        "v4 triagem por resumo (prov2)": 112,
+        "v4 triagem por resumo (amb)": 72,
+        "v4 triagem por resumo (ja51)": 40,
+        "v4 triagem por resumo (absent26)": 10,
+        "v4 triagem por resumo (LILACS)": 3
+      },
+      "texto_completo_por_bloco": {
+        "nucleo_65": 65,
+        "bloco_v3_78": 24,
+        "bloco_v4new_358": 0
+      },
+      "so_resumo_por_bloco": {
+        "nucleo_65": 0,
+        "bloco_v3_78": 54,
+        "bloco_v4new_358": 358
+      },
+      "explicacao_78_sem_nivel_no_v7": "O v7 afirmou texto completo = 65 (núcleo) + 24 (novos) e resumo = 334 (novos), somando 65+24+334 = 423, não 501. O erro: os 24 de texto completo 'novos' pertencem ao bloco v3 (E66-E147), não aos 358 novos do v4 — e os 358 novos do v4 são TODOS só-resumo. O v7 subtraiu os 24 do total de novos do v4 (358-24 = 334) e com isso apagou da conta o bloco v3 inteiro (78 estudos: 24 com texto completo + 54 só resumo). Contagem correta: texto completo 89 = 65 núcleo + 24 bloco v3; só resumo 412 = 358 bloco v4 + 54 bloco v3. Os 78 'sem nível' são exatamente o bloco v3 (origem 'v3 (redo PubMed/SciELO/IEEE/ACM)'): 19 redo PubMed + 2 SciELO + 31 ACM + 25 IEEE via Crossref + 1 IEEE v2.",
+      "erro_v7": {
+        "afirmado_texto_completo": 89,
+        "afirmado_so_resumo": 334,
+        "soma_afirmada": 423,
+        "faltam": 78,
+        "correto_so_resumo": 412
+      }
+    },
+    "3_validacao_declarada": {
+      "nucleo_65": {
+        "por_valor_csv": {
+          "ausente (texto completo)": 2,
+          "cruzada aleatória": 15,
+          "partição simples": 2,
+          "temporal": 46
+        },
+        "declaram_estrategia": 63,
+        "nao_declaram_ou_pendentes": 2
+      },
+      "bloco_v3_78": {
+        "por_valor_csv": {
+          "cruzada aleatória": 2,
+          "mista": 1,
+          "partição simples": 2,
+          "pendente": 55,
+          "temporal": 18
+        },
+        "declaram_estrategia": 23,
+        "nao_declaram_ou_pendentes": 55
+      },
+      "bloco_v4new_358": {
+        "por_valor_csv": {
+          "cruzada aleatória": 3,
+          "não declarada (resumo)": 341,
+          "partição simples": 1,
+          "pendente": 7,
+          "temporal": 6
+        },
+        "declaram_estrategia": 10,
+        "nao_declaram_ou_pendentes": 348
+      },
+      "total_501": {
+        "por_valor_csv": {
+          "ausente (texto completo)": 2,
+          "cruzada aleatória": 20,
+          "mista": 1,
+          "não declarada (resumo)": 341,
+          "partição simples": 5,
+          "pendente": 62,
+          "temporal": 70
+        },
+        "declaram_estrategia": 96,
+        "nao_declaram_ou_pendentes": 405
+      },
+      "resolucao_contradicao": "Correto: 96 estudos declaram estratégia (63 núcleo + 23 bloco v3 + 10 bloco v4), não 92. O '92' do v7 é impossível: exigiria 82 do núcleo de 65, pois só 10 novos do v4 declaram. O 92 do v7 combina dois erros: (a) contou validação temporal só no núcleo+v3 (46+18 = 64) e esqueceu os 6 temporais do bloco v4 — o total correto de temporal é 70 (46+18+6); (b) somou os 2 'Ausente' do núcleo como se declarassem estratégia — 'Ausente' significa texto completo lido e NENHUMA estratégia declarada. Conta correta: 70 temporal + 20 cruzada aleatória (15 núcleo + 2 v3 + 3 v4) + 5 partição simples (2+2+1) + 1 mista = 96 declaram; 405 não declaram/pendentes (341 não declarada no resumo + 62 pendentes + 2 ausentes). Regra de contagem: 'declara' = validacao normalizada em {temporal, cruzada aleatória, partição simples, mista}; 'Pendente'/'pendente'/'não declarada' e 'Ausente' não contam como declaração.",
+      "novos_v4_declaram_detalhe": {
+        "temporal_6": 6,
+        "cruzada_aleatoria_3": 3,
+        "particao_1": 1,
+        "total_10": 10,
+        "regra": "só o bloco v4new (358, extraídos por resumo); os 23 do bloco v3 que declaram (18 temporal + 2 aleatória + 2 treino/teste + 1 mista) não entram nesse '10' porque 24 do bloco v3 têm texto completo."
+      }
+    },
+    "4_aq": {
+      "fonte": "/home/hatch/workspace/triagem_v4_work/monografia.txt",
+      "definicoes_quadro5": {
+        "AQ1": "O estudo descreve claramente a fonte, o período e a granularidade dos dados?",
+        "AQ2": "O algoritmo ou modelo é descrito de forma suficiente para permitir compreensão ou reprodução?",
+        "AQ3": "Há separação adequada entre dados de treino, validação e teste?",
+        "AQ4": "O estudo utiliza métricas compatíveis com a tarefa de previsão ou classificação?",
+        "AQ5": "Há comparação com modelos de referência ou métodos tradicionais?",
+        "AQ6": "Há discussão sobre viés, limitações, explicabilidade, privacidade ou generalização?",
+        "AQ7": "O estudo apresenta potencial de aplicação prática em vigilância epidemiológica?"
+      },
+      "estudos_parseados_quadro10": 65,
+      "atendimento_nucleo_65": {
+        "AQ1": 63,
+        "AQ2": 63,
+        "AQ3": 62,
+        "AQ4": 65,
+        "AQ5": 58,
+        "AQ6": 38,
+        "AQ7": 65
+      },
+      "escore_medio": 6.37,
+      "escore_medio_sem_aq7": 5.37,
+      "distribuicao_escore": {
+        "4/7": 3,
+        "5/7": 5,
+        "6/7": 22,
+        "7/7": 35
+      },
+      "aq3_falham": [
+        "E02",
+        "E10",
+        "E48"
+      ],
+      "aq3_falham_validacao_csv": {
+        "E02": "Ausente",
+        "E10": "Treino/teste",
+        "E48": "Ausente"
+      },
+      "nucleo_validacao_cruzada_aleatoria": 15,
+      "cruzada_aleatoria_que_passam_aq3": 15,
+      "definicao_aq3": "Há separação adequada entre dados de treino, validação e teste?",
+      "resolucao": "AQ3 (Quadro 5 da monografia) = 'Há separação adequada entre dados de treino, validação e teste?' — NÃO é 'usou validação cruzada aleatória' e NÃO é 'usou validação temporal'. É um julgamento de adequação da separação, feito sobre o texto completo. Por isso 62/65 é coerente com 15 estudos do núcleo usando validação cruzada aleatória: dos 15, todos os 15 passam AQ3 (a cruzada aleatória separa treino/teste, ainda que com risco de vazamento temporal — ressalva que a própria monografia faz no texto, sem reprovar AQ3 por isso). Os 3 que falham AQ3 são E02 (validacao 'Ausente'), E48 ('Ausente') e E10 ('Treino/teste'): os dois 'Ausente' não descrevem separação alguma, e E10 descreve partição simples treino/teste sem conjunto de validação, julgada inadequada. A definição original EXISTE nos dados (Quadro 5) e foi apenas omitida do artigo v7, que citou AQ3 sem defini-lo — daí a aparente contradição. Não é preciso redefinir AQ3; é preciso defini-lo no texto do artigo. Nota: E86, citado na avaliação, NÃO pertence ao núcleo (é do redo PubMed, validacao 'Aleatoria') e AQ1-AQ7 nunca foram avaliados nele; usá-lo contra o 62/65 é erro de categoria.",
+      "aq_novos": "AQ1-AQ7 dos 436 novos NÃO existem nos dados: o CSV não tem colunas AQ e a avaliação parcial por resumo do v7 (AQ1 em 228, AQ2 em 293, AQ4 em 180) não é reproduzível a partir de nenhuma coluna do CSV — não há registro de como foi contada. Para v8, AQ dos novos fica pendente de leitura integral (trabalho futuro), sem número inventado."
+    },
+    "5_ieee": {
+      "triagem_nativa_1626": {
+        "total": 1626,
+        "por_decisao": {
+          "AMBIGUO": 152,
+          "EXCLUIDO": 1073,
+          "INCLUIDO_PROV": 293,
+          "JA_INCLUIDO_CORPUS": 21,
+          "JA_TRIADO_608_EXCLUIDO": 36,
+          "JA_TRIADO_608_INCLUIDO": 51
+        },
+        "por_origem_decisao": {
+          "corpus_v3": 21,
+          "dedup_interno": 3,
+          "ieee608": 87,
+          "regra_titulo": 1192,
+          "revisao_manual_spotcheck": 46,
+          "revisao_manual_titulo": 277
+        },
+        "decisoes_por_regra_titulo": 1192,
+        "regra_titulo_por_decisao": {
+          "INCLUIDO_PROV": 228,
+          "EXCLUIDO": 823,
+          "AMBIGUO": 141
+        }
+      },
+      "confirmados_por_resumo_v4": {
+        "prov1_prov2": 233,
+        "amb": 72,
+        "ja51": 40,
+        "absent26": 10,
+        "total_355": 355,
+        "nativo_345": 345
+      },
+      "fluxo_verificacao_por_resumo": {
+        "verificados": 522,
+        "regra": "496 na lista nativa (293 provisórios + 152 ambíguos + 51 do arquivo 608 reaparecidos) + 26 fora da lista nativa com origem verificada por DOI (absent26)",
+        "confirmados_355": 355,
+        "excluidos_152": 152,
+        "ambiguos_15": 15,
+        "soma": 522,
+        "proveniencia": "Confirmados (355) recalculados do CSV final (origens prov1/prov2/amb/ja51/absent26). Excluídos (152) e ambíguos (15) vêm do relato da verificação v4 (pendências v4): o arquivo por registro das decisões por resumo (/tmp/v4batches) não existe mais, então não há recomputo independente desses dois números a partir dos CSVs sobreviventes. Ressalva: o relato v4 tem inconsistência de 2 registros no fluxo dos ambíguos (72 confirmados + 76 excluídos + 2 ambíguos = 150, não 152); os totais que fecham o fluxo (355+152+15 = 522) implicam 4 ambíguos nesse fluxo, não 2.",
+        "nota_avaliacao_512": "A avaliação escreveu '233+72+40 = 345 de 496 verificados, com 152 excluídos e 15 ambíguos somando 512'. O 512 é um lapso aritmético da própria avaliação: ela somou 345+152+15 mas esqueceu os 10 confirmados do absent26. O correto é 355+152+15 = 522 = 496+26."
+      },
+      "reconciliacao": {
+        "numero_unico_abstract_tabela1": 381,
+        "decomposicao_381": {
+          "ieee_nativo_345": 345,
+          "ieee_via_crossref_36": 36,
+          "via_crossref_bloco_v3_26": 26,
+          "via_crossref_bloco_v4_10": 10
+        },
+        "o_que_e_355": "355 = estudos NOVOS do v4 confirmados por resumo: 345 nativos + 10 absent26. Não inclui os 26 IEEE via Crossref já decididos no v3 (E68, E69, E93-E116).",
+        "o_que_e_345": "345 = 233 provisórios + 72 ambíguos + 40 do arquivo 608 confirmados, todos dentro da lista nativa de 1.626.",
+        "o_que_e_381": "381 = 345 nativos + 36 via Crossref = TODOS os estudos de origem IEEE no corpus de 501. É o número que a Tabela 1 precisa (65+19+2+381+3+31 = 501) e o que o abstract deve afirmar, com a decomposição."
+      },
+      "regra_titulo_c2": {
+        "decisoes_por_regra": 1192,
+        "pct_dos_1626": 73.3,
+        "nota": "1.192 decisões da triagem IEEE (823 exclusões, 228 provisórios, 141 ambíguos) vieram de regra automática por título (origem_decisao='regra_titulo'); 277 por revisão manual de título, 87 herdadas do arquivo 608, 46 por spot-check manual e 21 já no corpus v3. O v7 não declarava a regra no Método — ponto C2 da avaliação."
+      }
+    },
+    "6_prisma_tabela1": {
+      "por_base": {
+        "pubmed_principal": {
+          "identificados": 211,
+          "triados": 205,
+          "incluidos": 65,
+          "excluidos_titulo_resumo": 118,
+          "excluidos_texto_completo": 22,
+          "nota": "211 = 210 PubMed + 1 por vias complementares (relatório PubMed dez/2026); 205 triados — a diferença de 6 registros entre identificados e triados não é explicada nas fontes; 22 excluídos em texto completo = Apêndice C da monografia.",
+          "fonte_identificados": "monografia + relatorio_pubmed_dez2026.md"
+        },
+        "pubmed_redo": {
+          "identificados": 2985,
+          "triados": 162,
+          "incluidos": 19,
+          "provisorios_grupo_b": 4,
+          "limítrofes": 5,
+          "excluidos": 139,
+          "nota": "162 triados = 19 incluídos (E70-E88) + 4 provisórios (E89-E92, fora do total) + 139 excluídos, dos quais 5 rotulados LIMÍTROFE no CSV (motivos registrados; nenhum incluído). O texto do v7 somava 19+4+134 = 157 e deixava 5 sem destino; aqui os 5 LIMÍTROFE contam como excluídos.",
+          "fonte": "triagem-pubmed-redo.csv"
+        },
+        "scielo": {
+          "identificados": 52,
+          "triados": 11,
+          "incluidos": 2,
+          "pendentes": 2,
+          "excluidos": 7,
+          "nota": "52 = 30 interface EN + 22 PT (contagens nativas); só 11 triados nominalmente; 2 incluídos (E66-E67); 2 pendentes por indexação não confirmada (Lima 2026; Pereira 2025, ambos dengue, Brasil). Os 41 identificados não triados nominalmente são ressalva de cobertura.",
+          "fonte": "triagem-scielo.csv"
+        },
+        "ieee_nativa": {
+          "identificados": 1626,
+          "triados": 1626,
+          "incluidos": 345,
+          "nota": "345 = 233 prov + 72 amb + 40 do arquivo 608, confirmados por resumo."
+        },
+        "ieee_via_crossref_suplementar": {
+          "identificados_arquivo_608": 608,
+          "incluidos": 36,
+          "nota": "Busca complementar por relevância (Crossref top-100), não somada aos identificados do fluxo principal: 87 dos 608 títulos reaparecem na lista nativa (contados lá) e a sobreposição com as demais bases não foi verificada. Os 36 incluídos são 26 decididos no v3 + 10 verificados fora da lista nativa (E493-E502). Em PRISMA, entram como 'outras fontes'."
+        },
+        "lilacs": {
+          "linhas": 64,
+          "identificados_unicos": 52,
+          "triados": 52,
+          "incluidos": 3,
+          "incluidos_linhas": 4,
+          "excluidos_unicos": 49,
+          "nota": "64 linhas = 52 únicos após dedup PT×EN (12 linhas com duplicata_de preenchido); 4 linhas INCLUIDO = 3 únicos (biblio-1346025 aparece em PT e EN). 2 ambíguos + 2 pendentes resolvidos por resumo: todos excluídos.",
+          "fonte": "triagem_lilacs_64_completa.csv"
+        },
+        "acm_proxy_openalex": {
+          "identificados": 166,
+          "triados": 166,
+          "incluir_bruto": 33,
+          "incluidos_unicos": 31,
+          "excluidos": 135,
+          "nota": "166 triados via proxy OpenAlex (busca nativa é Premium); 33 INCLUIR menos 2 duplicatas internas (id 146 = versão em periódico do id 118; id 165 = duplicata do id 156) = 31 únicos (E117-E147). Um estudo (E147) estava fora da busca refinada por falha de metadado no OpenAlex.",
+          "fonte": "triagem-acm.csv"
+        }
+      },
+      "totais_fluxo_principal": {
+        "identificados_unicos": 5092,
+        "triados": 2222,
+        "incluidos_fluxo_principal": 465,
+        "incluidos_outras_fontes_ieee_crossref": 36,
+        "incluidos_total": 501
+      },
+      "correcao_total_v7": "O v7 afirmou identificados = 5.104. O valor correto no fluxo principal é 5.092 = 211 + 2.985 + 52 + 1.626 + 52 (LILACS únicos, não 64 linhas) + 166 (ACM). O 5.104 do v7 soma as 12 duplicatas PT×EN da LILACS e conta os 166 da ACM no total embora a célula da ACM mostre '—'. Triados = 2.222, confirmado (205+162+11+1.626+52+166). Ressalva: as duas buscas PubMed podem se sobrepor (os 211 registros de agosto provavelmente estão em grande parte dentro dos 2.985 de dezembro; sobreposição não verificada — se os 211 estiverem todos contidos nos 2.985, o total único cai para 4.881). O arquivo suplementar de 608 registros Crossref não entra nos identificados (ver nota IEEE)."
+    },
+    "7_regiao": {
+      "cache_openalex": "/home/hatch/workspace/your_files/openalex_78_cache.json",
+      "cache_cobertura": {
+        "com_resumo": 77,
+        "sem_resumo_no_cache": 1
+      },
+      "preenchimento_78": {
+        "preenchidos_com_lugar": 70,
+        "nao_identificada": 8,
+        "por_fonte": {
+          "resumo": 55,
+          "titulo": 23
+        },
+        "por_grupo": {
+          "América Latina e Caribe": 4,
+          "Brasil": 3,
+          "Ásia": 29,
+          "Multipaís": 8,
+          "América do Norte": 17,
+          "Oceania": 2,
+          "África": 1,
+          "Não identificada": 8,
+          "Europa": 4,
+          "Oriente Médio": 1,
+          "Global": 1
+        },
+        "nao_identificados_ids": [
+          "E104",
+          "E109",
+          "E118",
+          "E123",
+          "E128",
+          "E139",
+          "E145",
+          "E146"
+        ],
+        "regra": "Lugar extraído de título/resumo (OpenAlex) com gazetteer país/cidade->região; título tem prioridade sobre o resumo; país de afiliação dos autores NÃO foi usado (não é região de aplicação). 'Não identificada' = título e resumo não nomeiam lugar nem escopo mundial. 'San Juan' lido como Porto Rico (conjunto clássico de dengue do CDC); 'Beijing'/'Quezon City'/'Virginia' lidos como cidade->país; 'Ontario' como província->Canadá; 'Arizona'/'Arkansas'/'Oklahoma' como estados->Estados Unidos; 'US states'->Estados Unidos. Estudos multirregionais ficam fora dos estratos de região única nos contrastes."
+      },
+      "distribuicao_regiao_v8_grupos": {
+        "América Latina e Caribe": 12,
+        "América do Norte": 38,
+        "Brasil": 31,
+        "Europa": 14,
+        "Global": 22,
+        "Multipaís": 10,
+        "Não declarada": 170,
+        "Não identificada": 8,
+        "Oceania": 3,
+        "Oriente Médio": 3,
+        "África": 10,
+        "Ásia": 180
+      },
+      "america_latina_caribe_incl_brasil": 43,
+      "comparacao_v7": {
+        "asia_v8": 180,
+        "asia_v7": 180,
+        "brasil_v8": 31,
+        "brasil_v7": 32,
+        "latam_incl_brasil_v8": 43,
+        "latam_v7": 44,
+        "america_norte_v8": 38,
+        "america_norte_v7": 38,
+        "nota": "Ásia reproduz exatamente o 180 do v7. América do Norte 38 (v7: 38) também reproduz, após incluir no gazetteer 'Ontario'->Canadá (E71), 'US states'->EUA (E72) e 'Arizona'/'Arkansas'/'Oklahoma'->EUA (E80). Brasil 31 (v7: 32) e Am. Latina incl. Brasil 43 (v7: 44) não reproduzem: o v7 provavelmente contou estudos multirregionais pelo país principal (ex.: E76 Brasil+Panamá, E116 inclui Brasil) e/ou usou afiliação/texto completo para parte dos 8 restantes não identificados. Com a regra título/resumo, esses números do v7 não são auditáveis — a divergência é de regra, não de erro aritmético, e fica registrada."
+      },
+      "detalhe_por_estudo": {
+        "E66": {
+          "valor": "Peru",
+          "grupo": "América Latina e Caribe",
+          "fonte": "resumo",
+          "paises": [
+            "Peru"
+          ],
+          "termos": [
+            "peru"
+          ],
+          "resumo_openalex": true
+        },
+        "E67": {
+          "valor": "Brasil",
+          "grupo": "Brasil",
+          "fonte": "titulo",
+          "paises": [
+            "Brasil"
+          ],
+          "termos": [
+            "brazil"
+          ],
+          "resumo_openalex": true
+        },
+        "E68": {
+          "valor": "Malásia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Malásia"
+          ],
+          "termos": [
+            "malaysia"
+          ],
+          "resumo_openalex": true
+        },
+        "E69": {
+          "valor": "Bangladesh",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Bangladesh"
+          ],
+          "termos": [
+            "bangladesh"
+          ],
+          "resumo_openalex": true
+        },
+        "E70": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E71": {
+          "valor": "Canadá",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Canadá"
+          ],
+          "termos": [
+            "ontario"
+          ],
+          "resumo_openalex": true
+        },
+        "E72": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "us states"
+          ],
+          "resumo_openalex": true
+        },
+        "E73": {
+          "valor": "Brasil",
+          "grupo": "Brasil",
+          "fonte": "titulo",
+          "paises": [
+            "Brasil"
+          ],
+          "termos": [
+            "brazil"
+          ],
+          "resumo_openalex": true
+        },
+        "E74": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E75": {
+          "valor": "China",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "China"
+          ],
+          "termos": [
+            "beijing"
+          ],
+          "resumo_openalex": true
+        },
+        "E76": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "titulo",
+          "paises": [
+            "Brasil",
+            "Panamá"
+          ],
+          "termos": [
+            "brazil",
+            "panama"
+          ],
+          "resumo_openalex": true
+        },
+        "E77": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "u.s."
+          ],
+          "resumo_openalex": true
+        },
+        "E78": {
+          "valor": "Austrália",
+          "grupo": "Oceania",
+          "fonte": "titulo",
+          "paises": [
+            "Austrália"
+          ],
+          "termos": [
+            "australia"
+          ],
+          "resumo_openalex": true
+        },
+        "E79": {
+          "valor": "Vietnã",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Vietnã"
+          ],
+          "termos": [
+            "ho chi minh",
+            "vietnam"
+          ],
+          "resumo_openalex": false
+        },
+        "E80": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "arizona",
+            "arkansas",
+            "oklahoma"
+          ],
+          "resumo_openalex": true
+        },
+        "E81": {
+          "valor": "China",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "China"
+          ],
+          "termos": [
+            "chinese"
+          ],
+          "resumo_openalex": true
+        },
+        "E82": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [
+            "Espanha",
+            "França",
+            "Japão"
+          ],
+          "termos": [
+            "france",
+            "french",
+            "japan",
+            "spain",
+            "spanish"
+          ],
+          "resumo_openalex": true
+        },
+        "E83": {
+          "valor": "Hong Kong",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Hong Kong"
+          ],
+          "termos": [
+            "hong kong"
+          ],
+          "resumo_openalex": true
+        },
+        "E84": {
+          "valor": "Brasil",
+          "grupo": "Brasil",
+          "fonte": "resumo",
+          "paises": [
+            "Brasil"
+          ],
+          "termos": [
+            "brazil"
+          ],
+          "resumo_openalex": true
+        },
+        "E85": {
+          "valor": "China",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "China"
+          ],
+          "termos": [
+            "china"
+          ],
+          "resumo_openalex": true
+        },
+        "E86": {
+          "valor": "Colômbia",
+          "grupo": "América Latina e Caribe",
+          "fonte": "resumo",
+          "paises": [
+            "Colômbia"
+          ],
+          "termos": [
+            "colombia"
+          ],
+          "resumo_openalex": true
+        },
+        "E87": {
+          "valor": "Tailândia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Tailândia"
+          ],
+          "termos": [
+            "thai",
+            "thailand"
+          ],
+          "resumo_openalex": true
+        },
+        "E88": {
+          "valor": "Nepal",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Nepal"
+          ],
+          "termos": [
+            "nepal"
+          ],
+          "resumo_openalex": true
+        },
+        "E93": {
+          "valor": "Peru",
+          "grupo": "América Latina e Caribe",
+          "fonte": "resumo",
+          "paises": [
+            "Peru"
+          ],
+          "termos": [
+            "peru"
+          ],
+          "resumo_openalex": true
+        },
+        "E94": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E95": {
+          "valor": "Indonésia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Indonésia"
+          ],
+          "termos": [
+            "indonesia"
+          ],
+          "resumo_openalex": true
+        },
+        "E96": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E97": {
+          "valor": "Bangladesh",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Bangladesh"
+          ],
+          "termos": [
+            "bangladesh"
+          ],
+          "resumo_openalex": true
+        },
+        "E98": {
+          "valor": "Porto Rico",
+          "grupo": "América Latina e Caribe",
+          "fonte": "titulo",
+          "paises": [
+            "Porto Rico"
+          ],
+          "termos": [
+            "san juan"
+          ],
+          "resumo_openalex": true
+        },
+        "E99": {
+          "valor": "Multipaís",
+          "grupo": "África",
+          "fonte": "titulo",
+          "paises": [
+            "Magrebe"
+          ],
+          "termos": [
+            "maghrebian"
+          ],
+          "resumo_openalex": true
+        },
+        "E100": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "in us"
+          ],
+          "resumo_openalex": true
+        },
+        "E101": {
+          "valor": "Malásia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Malásia"
+          ],
+          "termos": [
+            "malaysia"
+          ],
+          "resumo_openalex": true
+        },
+        "E102": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E103": {
+          "valor": "Indonésia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Indonésia"
+          ],
+          "termos": [
+            "indonesia"
+          ],
+          "resumo_openalex": true
+        },
+        "E104": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E105": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E106": {
+          "valor": "Bangladesh",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Bangladesh"
+          ],
+          "termos": [
+            "dhaka"
+          ],
+          "resumo_openalex": true
+        },
+        "E107": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "in us"
+          ],
+          "resumo_openalex": true
+        },
+        "E108": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "delhi",
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E109": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E110": {
+          "valor": "Ucrânia",
+          "grupo": "Europa",
+          "fonte": "titulo",
+          "paises": [
+            "Ucrânia"
+          ],
+          "termos": [
+            "ukraine"
+          ],
+          "resumo_openalex": true
+        },
+        "E111": {
+          "valor": "Indonésia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Indonésia"
+          ],
+          "termos": [
+            "indonesian"
+          ],
+          "resumo_openalex": true
+        },
+        "E112": {
+          "valor": "Arábia Saudita",
+          "grupo": "Oriente Médio",
+          "fonte": "resumo",
+          "paises": [
+            "Arábia Saudita"
+          ],
+          "termos": [
+            "saudi",
+            "saudi arabia"
+          ],
+          "resumo_openalex": true
+        },
+        "E113": {
+          "valor": "China",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "China"
+          ],
+          "termos": [
+            "china"
+          ],
+          "resumo_openalex": true
+        },
+        "E114": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "federal authorities"
+          ],
+          "resumo_openalex": true
+        },
+        "E115": {
+          "valor": "Índia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Índia"
+          ],
+          "termos": [
+            "india"
+          ],
+          "resumo_openalex": true
+        },
+        "E116": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [
+            "Brasil",
+            "Chile",
+            "Colômbia",
+            "Estados Unidos",
+            "México",
+            "Peru"
+          ],
+          "termos": [
+            "brazil",
+            "chile",
+            "colombia",
+            "mexico",
+            "peru",
+            "united states"
+          ],
+          "resumo_openalex": true
+        },
+        "E117": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "united states"
+          ],
+          "resumo_openalex": true
+        },
+        "E118": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E119": {
+          "valor": "Tailândia",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Tailândia"
+          ],
+          "termos": [
+            "thailand"
+          ],
+          "resumo_openalex": true
+        },
+        "E120": {
+          "valor": "Indonésia",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Indonésia"
+          ],
+          "termos": [
+            "indonesia"
+          ],
+          "resumo_openalex": true
+        },
+        "E121": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "usa"
+          ],
+          "resumo_openalex": true
+        },
+        "E122": {
+          "valor": "Coreia do Sul",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Coreia do Sul"
+          ],
+          "termos": [
+            "korea",
+            "south korea"
+          ],
+          "resumo_openalex": true
+        },
+        "E123": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E124": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E125": {
+          "valor": "Suíça",
+          "grupo": "Europa",
+          "fonte": "resumo",
+          "paises": [
+            "Suíça"
+          ],
+          "termos": [
+            "switzerland"
+          ],
+          "resumo_openalex": true
+        },
+        "E126": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "virginia"
+          ],
+          "resumo_openalex": true
+        },
+        "E127": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "titulo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "u.s."
+          ],
+          "resumo_openalex": true
+        },
+        "E128": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E129": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "california",
+            "in us",
+            "new york"
+          ],
+          "resumo_openalex": true
+        },
+        "E130": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "united states"
+          ],
+          "resumo_openalex": true
+        },
+        "E131": {
+          "valor": "Nova Zelândia",
+          "grupo": "Oceania",
+          "fonte": "resumo",
+          "paises": [
+            "Nova Zelândia"
+          ],
+          "termos": [
+            "new zealand"
+          ],
+          "resumo_openalex": true
+        },
+        "E132": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos",
+            "Japão"
+          ],
+          "termos": [
+            "japan",
+            "tokyo",
+            "usa"
+          ],
+          "resumo_openalex": true
+        },
+        "E133": {
+          "valor": "Islândia",
+          "grupo": "Europa",
+          "fonte": "resumo",
+          "paises": [
+            "Islândia"
+          ],
+          "termos": [
+            "iceland"
+          ],
+          "resumo_openalex": true
+        },
+        "E134": {
+          "valor": "Global",
+          "grupo": "Global",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E135": {
+          "valor": "Coreia do Sul",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Coreia do Sul"
+          ],
+          "termos": [
+            "korean"
+          ],
+          "resumo_openalex": true
+        },
+        "E136": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "united states"
+          ],
+          "resumo_openalex": true
+        },
+        "E137": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "in us"
+          ],
+          "resumo_openalex": true
+        },
+        "E138": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "resumo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "usa",
+            "washington"
+          ],
+          "resumo_openalex": true
+        },
+        "E139": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E140": {
+          "valor": "Taiwan",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Taiwan"
+          ],
+          "termos": [
+            "taiwan"
+          ],
+          "resumo_openalex": true
+        },
+        "E141": {
+          "valor": "Macau",
+          "grupo": "Ásia",
+          "fonte": "titulo",
+          "paises": [
+            "Macau"
+          ],
+          "termos": [
+            "macau"
+          ],
+          "resumo_openalex": true
+        },
+        "E142": {
+          "valor": "Filipinas",
+          "grupo": "Ásia",
+          "fonte": "resumo",
+          "paises": [
+            "Filipinas"
+          ],
+          "termos": [
+            "barangay",
+            "quezon city"
+          ],
+          "resumo_openalex": true
+        },
+        "E143": {
+          "valor": "Espanha",
+          "grupo": "Europa",
+          "fonte": "resumo",
+          "paises": [
+            "Espanha"
+          ],
+          "termos": [
+            "spain"
+          ],
+          "resumo_openalex": true
+        },
+        "E144": {
+          "valor": "Multipaís",
+          "grupo": "Multipaís",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E145": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E146": {
+          "valor": "Não identificada",
+          "grupo": "Não identificada",
+          "fonte": "resumo",
+          "paises": [],
+          "termos": [],
+          "resumo_openalex": true
+        },
+        "E147": {
+          "valor": "Estados Unidos",
+          "grupo": "América do Norte",
+          "fonte": "titulo",
+          "paises": [
+            "Estados Unidos"
+          ],
+          "termos": [
+            "new york"
+          ],
+          "resumo_openalex": true
+        }
+      },
+      "contrastes_regionais": {
+        "asia": {
+          "tabela": [
+            41,
+            19,
+            13,
+            107
+          ],
+          "p_bruto": 5.160406944825877e-15,
+          "n_estrato": 180,
+          "p_ajustado_holm_m7": 3.0962441668955257e-14
+        },
+        "brasil": {
+          "tabela": [
+            12,
+            4,
+            0,
+            15
+          ],
+          "p_bruto": 1.6120971772178427e-05,
+          "n_estrato": 31,
+          "p_ajustado_holm_m7": 4.836291531653528e-05
+        },
+        "comparacao_pre_preenchimento_avaliacao": "Antes do preenchimento (avaliação, G5): Ásia 32/46 vs 9/105 (p≈4,6e-14) e Brasil 11/14 vs 0/14 (p≈3,4e-05). Os valores pós-preenchimento estão em testes_n501 (clima_dengue_asia / clima_dengue_brasil). O contraste continua significativo nos dois estratos."
+      }
+    },
+    "8_tabelas_metricas": {
+      "tabela2_fontes_por_doenca": {
+        "Notif. oficiais": {
+          "total": 303,
+          "por_doenca": {
+            "Dengue": 81,
+            "COVID-19": 172,
+            "Influenza": 36,
+            "Múltiplas": 14
+          }
+        },
+        "Clima": {
+          "total": 113,
+          "por_doenca": {
+            "Dengue": 83,
+            "COVID-19": 13,
+            "Influenza": 15,
+            "Múltiplas": 2
+          }
+        },
+        "Busca": {
+          "total": 32,
+          "por_doenca": {
+            "Dengue": 6,
+            "COVID-19": 9,
+            "Influenza": 14,
+            "Múltiplas": 3
+          }
+        },
+        "Mobilidade": {
+          "total": 53,
+          "por_doenca": {
+            "Dengue": 3,
+            "COVID-19": 48,
+            "Influenza": 1,
+            "Múltiplas": 1
+          }
+        },
+        "Redes sociais": {
+          "total": 20,
+          "por_doenca": {
+            "Dengue": 2,
+            "COVID-19": 11,
+            "Influenza": 5,
+            "Múltiplas": 2
+          }
+        },
+        "Socioeconômicos": {
+          "total": 38,
+          "por_doenca": {
+            "Dengue": 20,
+            "COVID-19": 17,
+            "Influenza": 1,
+            "Múltiplas": 0
+          }
+        },
+        "Registros saúde": {
+          "total": 17,
+          "por_doenca": {
+            "Dengue": 5,
+            "COVID-19": 6,
+            "Influenza": 3,
+            "Múltiplas": 3
+          }
+        },
+        "Sensor. remoto": {
+          "total": 10,
+          "por_doenca": {
+            "Dengue": 8,
+            "COVID-19": 1,
+            "Influenza": 1,
+            "Múltiplas": 0
+          }
+        },
+        "Esgoto": {
+          "total": 5,
+          "por_doenca": {
+            "Dengue": 0,
+            "COVID-19": 4,
+            "Influenza": 0,
+            "Múltiplas": 1
+          }
+        },
+        "Genômicos": {
+          "total": 4,
+          "por_doenca": {
+            "Dengue": 0,
+            "COVID-19": 4,
+            "Influenza": 0,
+            "Múltiplas": 0
+          }
+        },
+        "Entomológicos": {
+          "total": 1,
+          "por_doenca": {
+            "Dengue": 1,
+            "COVID-19": 0,
+            "Influenza": 0,
+            "Múltiplas": 0
+          }
+        }
+      },
+      "tabela3_tecnicas": {
+        "Estatístico": 194,
+        "LSTM/GRU": 155,
+        "Outros métodos supervisionados": 113,
+        "Atenção": 99,
+        "Random Forest": 69,
+        "Gradient boosting": 59,
+        "SVM": 56,
+        "Redes neurais rasas": 52,
+        "Ensembles": 14,
+        "CNN": 31,
+        "Híbridos": 16,
+        "Redes neurais em grafo": 16,
+        "PLN": 13,
+        "Transferência de aprendizado": 7,
+        "Autômato celular": 1
+      },
+      "metricas": {
+        "RMSE": 112,
+        "Acurácia": 96,
+        "MAE": 74,
+        "R²": 55,
+        "MAPE": 48,
+        "AUC-ROC": 18,
+        "F1": 24,
+        "Sensibilidade": 13,
+        "Especificidade": 8,
+        "Precisão": 9,
+        "Correlação": 20,
+        "MSE": 26,
+        "CRPS": 2,
+        "Lead time": 12,
+        "AUPRC": 3
+      },
+      "multifonte": {
+        "n": 171,
+        "pct_501": 34.1,
+        "pct_entre_com_fonte": 45.7
+      },
+      "com_ao_menos_uma_fonte": {
+        "n": 374,
+        "pct_501": 74.7,
+        "notif_entre_com_fonte_pct": 81.0
+      },
+      "sem_metrica": {
+        "n": 220,
+        "pct_501": 43.9
+      },
+      "validacao_resumo": {
+        "temporal": 70,
+        "cruzada_aleatoria": 20,
+        "particao_simples": 5,
+        "mista": 1,
+        "declaram": 96
+      },
+      "divergencias_vs_v7": [
+        {
+          "item": "Tabela 2 — Mobilidade total",
+          "v7": 54,
+          "v8": 53,
+          "regra": "token Mobilidade/Mobil. em fontes; v7 contou 4 na dengue, o CSV dá 3 (E07, E31, E438)."
+        },
+        {
+          "item": "Tabela 2 — Socioeconômicos total",
+          "v7": 37,
+          "v8": 38,
+          "regra": "tokens Socioec./Socioecon (6+32 ocorrências)."
+        },
+        {
+          "item": "Tabela 2 — Redes sociais COVID-19",
+          "v7": 10,
+          "v8": 11,
+          "regra": "token Redes/Redes soc.; CSV dá 11 COVID-19 e 2 Múltiplas; o v7 dá 10 e 3 — 1 estudo trocado de doença entre as versões do CSV."
+        },
+        {
+          "item": "Tabela 3 — Ensembles",
+          "v7": 30,
+          "v8": 14,
+          "regra": "token 'Ensemble' em tecnicas. Nenhuma regra por token reproduz 30 (ver diagnostico_ensemble_hibrido)."
+        },
+        {
+          "item": "Tabela 3 — Híbridos",
+          "v7": 27,
+          "v8": 16,
+          "regra": "token 'Híbrido'/'Hibrido'. Definição do Quadro 7 da monografia: acoplamento de modelo compartimental (SIR/SIRD) a ML."
+        },
+        {
+          "item": "Tabela 3 — Modelos estatísticos",
+          "v7": 190,
+          "v8": 194,
+          "regra": "tokens Estatistico/Estatístico."
+        },
+        {
+          "item": "Tabela 3 — LSTM/GRU",
+          "v7": 154,
+          "v8": 155,
+          "regra": "tokens LSTM/LSTM/GRU."
+        },
+        {
+          "item": "Tabela 3 — Atenção",
+          "v7": 97,
+          "v8": 99,
+          "regra": "tokens Atencao/Atenção."
+        },
+        {
+          "item": "Tabela 3 — Random Forest",
+          "v7": 68,
+          "v8": 69,
+          "regra": "token RF."
+        },
+        {
+          "item": "Tabela 3 — SVM",
+          "v7": 54,
+          "v8": 56,
+          "regra": "token SVM."
+        },
+        {
+          "item": "Tabela 3 — Redes neurais rasas",
+          "v7": 51,
+          "v8": 52,
+          "regra": "tokens MLP/RedesRasas."
+        },
+        {
+          "item": "Tabela 3 — CNN",
+          "v7": 29,
+          "v8": 31,
+          "regra": "token CNN."
+        },
+        {
+          "item": "Tabela 3 — Redes neurais em grafo",
+          "v7": 15,
+          "v8": 16,
+          "regra": "tokens GNN/Grafo."
+        },
+        {
+          "item": "Métricas — RMSE",
+          "v7": 108,
+          "v8": 112,
+          "regra": "token RMSE em metricas."
+        },
+        {
+          "item": "Métricas — Acurácia",
+          "v7": 95,
+          "v8": 96,
+          "regra": "tokens Acuracia/Acurácia."
+        },
+        {
+          "item": "Métricas — MAE",
+          "v7": 71,
+          "v8": 74,
+          "regra": "token MAE."
+        },
+        {
+          "item": "Métricas — R²",
+          "v7": 54,
+          "v8": 55,
+          "regra": "tokens R²/R2."
+        },
+        {
+          "item": "Métricas — MAPE",
+          "v7": 47,
+          "v8": 48,
+          "regra": "token MAPE."
+        },
+        {
+          "item": "Métricas — Lead time (antecedência)",
+          "v7": 13,
+          "v8": 12,
+          "regra": "tokens 'Lead time'/'LeadTime' em metricas: 9 núcleo + 3 novos (E77, E81, E96) = 12. O 13º do v7 não existe no CSV; a frase do v7 'entre 13 e 24' também falha para 12."
+        },
+        {
+          "item": "Estudos sem métrica",
+          "v7": 225,
+          "v8": 220,
+          "regra": "campo metricas vazio."
+        },
+        {
+          "item": "Estudos com ao menos uma fonte",
+          "v7": 371,
+          "v8": 374,
+          "regra": "campo fontes não vazio. O v7 calculou 46,1% multifonte e 80,9% séries oficiais sobre 371; sobre 374 os valores são 45,7% e 81,0% — diferença de instantâneo do CSV (3 estudos)."
+        }
+      ],
+      "nota_geral_tabelas": "Quase todas as divergências pequenas (+1 a +4 no CSV vs v7) têm o mesmo sinal: o v7 foi calculado sobre um instantâneo anterior do CSV (antes das últimas correções de extração). As duas divergências grandes (Ensembles 30 vs 14; Híbridos 27 vs 16) não se explicam por instantâneo: nenhuma regra por token as reproduz (ver item 8, diagnóstico). Os valores v8 são os contados do CSV final.",
+      "diagnostico_ensemble_hibrido": {
+        "regras_testadas": {
+          "token Ensemble": 14,
+          "token Híbridos": 16,
+          "Ensemble ou (RF e GB)": 47,
+          "Ensemble ou Híbridos": 30,
+          ">=2 familias de tecnica": 257,
+          ">=3 tecnicas": 130,
+          "RF e GB": 36
+        },
+        "conclusao": "Nenhuma regra por token reproduz Ensembles=30 ou Híbridos=27 do v7. Uma coincidência: |Ensemble ∪ Híbridos| = 30, exatamente o 'Ensembles 30' do v7 — sugere que o v7 somou as duas categorias numa linha (ou contou a união como ensembles). Para Híbridos=27 nenhuma regra testada chega perto (16 por token; 24 com Ensemble+Estatístico). Hipótese mais provável: a Tabela 3 do v7 foi gerada de um arquivo intermediário distinto do CSV final (o v4_stats.json citado nas pendências v4 não existe mais em /tmp). Os valores v8 (14 e 16) seguem os tokens do CSV final e a definição do Quadro 7 da monografia."
+      }
+    },
+    "9_testes_fisher_holm": {
+      "testes_n501": {
+        "clima_dengue": {
+          "tabela": [
+            83,
+            36,
+            30,
+            352
+          ],
+          "p_bruto": 2.2000163790129185e-40,
+          "p_ajustado_holm_m7": 1.540011465309043e-39
+        },
+        "busca_influenza": {
+          "tabela": [
+            14,
+            32,
+            18,
+            437
+          ],
+          "p_bruto": 5.9406047951651146e-08,
+          "p_ajustado_holm_m7": 2.970302397582557e-07
+        },
+        "mobilidade_covid": {
+          "tabela": [
+            48,
+            272,
+            5,
+            176
+          ],
+          "p_bruto": 6.543986277365365e-06,
+          "p_ajustado_holm_m7": 2.617594510946146e-05
+        },
+        "clima_dengue_asia": {
+          "tabela": [
+            41,
+            19,
+            13,
+            107
+          ],
+          "p_bruto": 5.160406944825877e-15,
+          "n_estrato": 180,
+          "p_ajustado_holm_m7": 3.0962441668955257e-14
+        },
+        "clima_dengue_brasil": {
+          "tabela": [
+            12,
+            4,
+            0,
+            15
+          ],
+          "p_bruto": 1.6120971772178427e-05,
+          "n_estrato": 31,
+          "p_ajustado_holm_m7": 4.836291531653528e-05
+        },
+        "cv_classico_vs_profundo": {
+          "tabela": [
+            16,
+            32,
+            3,
+            44
+          ],
+          "p_bruto": 0.0015725360153742828,
+          "definicao": "clássico-só = tem token clássico/estatístico (incl. redes neurais rasas) e nenhum token profundo; profundo = tem ao menos um token profundo (LSTM/GRU, Atenção, CNN, Grafo); denominador = só estudos que declaram estratégia (n=96).",
+          "n_classico": 48,
+          "n_profundo": 47,
+          "p_ajustado_holm_m7": 0.0015725360153742828
+        },
+        "antecedencia_digital_vs_demais": {
+          "tabela": [
+            8,
+            98,
+            4,
+            391
+          ],
+          "p_bruto": 0.0007379175044426788,
+          "definicao": "digital não convencional = Busca, Redes sociais, Mobilidade ou Sensor. remoto (qualquer uma). Lead time = token 'Lead time' em metricas (12 estudos).",
+          "n_digital": 106,
+          "n_demais": 395,
+          "p_ajustado_holm_m7": 0.0014758350088853575
+        }
+      },
+      "maior_p_ajustado": 0.0015725360153742828,
+      "conferencia_m1_avaliacao": {
+        "p_bruto_tabela_v7_cv_17_47_vs_3_41": 0.0017675510312437114,
+        "p_bruto_tabela_v7_lead_8_107_vs_5_394": 0.0016903502649762258,
+        "holm_sobre_esses_dois": "Ordenados, os dois maiores p brutos da família de 7 seriam 0,00169 e 0,00177; por Holm: 2×0,00169 = 0,00338 e max(0,00338; 1×0,00177) = 0,00338 ≈ 0,0034 — confirma a avaliação (M1): os '0,002 ajustados' do v7 são os p brutos, e o correto é 0,0034 para ambos. Atenção: isso vale para AS TABELAS AFIRMADAS no v7; os p recalculados em v8 (tabelas acima) têm seus próprios valores de Holm."
+      },
+      "estratificacao_nivel_evidencia": {
+        "texto_completo_n89": {
+          "clima_dengue": {
+            "tabela": [
+              41,
+              5,
+              8,
+              35
+            ],
+            "p_bruto": 6.552816088892541e-12
+          },
+          "busca_influenza": {
+            "tabela": [
+              8,
+              4,
+              10,
+              67
+            ],
+            "p_bruto": 0.00019128443725156428
+          },
+          "mobilidade_covid": {
+            "tabela": [
+              9,
+              14,
+              3,
+              63
+            ],
+            "p_bruto": 0.0001682516610786322
+          }
+        },
+        "so_resumo_n412": {
+          "clima_dengue": {
+            "tabela": [
+              42,
+              31,
+              22,
+              317
+            ],
+            "p_bruto": 8.212857212890586e-22
+          },
+          "busca_influenza": {
+            "tabela": [
+              6,
+              28,
+              8,
+              370
+            ],
+            "p_bruto": 0.0003782487677089201
+          },
+          "mobilidade_covid": {
+            "tabela": [
+              39,
+              258,
+              2,
+              113
+            ],
+            "p_bruto": 0.0001744103759521627
+          }
+        },
+        "confirmacao_avaliacao_secao7": "Confere exatamente com a avaliação, seção 7: clima-dengue 41/46 vs 8/43 (texto completo) e 42/73 vs 22/339 (resumo); busca-influenza 8/12 vs 10/77 e 6/34 vs 8/378; mobilidade-COVID 9/23 vs 3/66 e 39/297 vs 2/115. Todos os 6 p brutos < 0,001 — os três contrastes resistem ao nível de evidência."
+      },
+      "cv_variantes_e_diagnostico": {
+        "variantes": {
+          "primaria_classico_com_mlp_vs_profundo": {
+            "tabela": [
+              16,
+              32,
+              3,
+              44
+            ],
+            "p_bruto": 0.0015725360153742828
+          },
+          "variante_mlp_fora_do_classico": {
+            "tabela": [
+              16,
+              32,
+              3,
+              44
+            ],
+            "p_bruto": 0.0015725360153742828
+          },
+          "variante_classico_estrito": {
+            "tabela": [
+              13,
+              21,
+              3,
+              44
+            ],
+            "p_bruto": 0.0005401143137851095
+          },
+          "variante_misto_excluido": {
+            "tabela": [
+              16,
+              32,
+              1,
+              16
+            ],
+            "p_bruto": 0.02855890074747664
+          }
+        },
+        "busca_exaustiva_17_47_vs_3_41": {
+          "encontrada": false,
+          "atribuicoes_que_reproduzem": [],
+          "conclusao": "Nenhuma atribuição dos tokens restantes ao grupo clássico reproduz 17/47 vs 3/41 do v7. A definição primária dá 16/48 vs 3/47: o v7 tem +1 no numerador clássico, -1 no denominador clássico e -6 no denominador profundo. Detalhe: E86 é o único estudo que declara estratégia e não cabe em nenhum dos dois grupos (só 'Híbrido', validação aleatória); contá-lo no grupo clássico explicaria o numerador 17, mas não os denominadores. Compatível com instantâneo anterior do CSV. Para v8, vale a definição primária, explícita e reproduzível."
+        }
+      },
+      "antecedencia_variantes": {
+        "variantes": {
+          "primaria_busca_redes_mobilidade_sensor": {
+            "tabela": [
+              8,
+              98,
+              4,
+              391
+            ],
+            "p_bruto": 0.0007379175044426788,
+            "n_digital": 106
+          },
+          "busca_redes_mobilidade": {
+            "tabela": [
+              8,
+              89,
+              4,
+              400
+            ],
+            "p_bruto": 0.000382142154824372,
+            "n_digital": 97
+          },
+          "mais_esgoto": {
+            "tabela": [
+              8,
+              93,
+              4,
+              396
+            ],
+            "p_bruto": 0.0005163630443088405,
+            "n_digital": 101
+          },
+          "mais_esgoto_genomicos": {
+            "tabela": [
+              8,
+              96,
+              4,
+              393
+            ],
+            "p_bruto": 0.000641284125307074,
+            "n_digital": 104
+          },
+          "mais_sensor_remoto": {
+            "tabela": [
+              8,
+              98,
+              4,
+              391
+            ],
+            "p_bruto": 0.0007379175044426788,
+            "n_digital": 106
+          },
+          "mais_esgoto_sensor": {
+            "tabela": [
+              8,
+              102,
+              4,
+              387
+            ],
+            "p_bruto": 0.0009680659620452185,
+            "n_digital": 110
+          }
+        },
+        "busca_8_107_vs_5_394": {
+          "encontrada": false,
+          "subconjuntos_que_reproduzem": [],
+          "conclusao": "Impossível reproduzir 8/107 vs 5/394 a partir do CSV final: o CSV tem 12 estudos com Lead time (9 núcleo + 3 novos), e a tabela do v7 soma 13 (8+5). O 13º estudo com antecedência não existe na coluna metricas do CSV. A definição primária (Busca+Redes+Mobilidade+Sensor. remoto, validada no núcleo: 33 estudos, 7/33 vs 2/32) dá 8/106 vs 4/395."
+        }
+      }
+    },
+    "10_sensibilidade_sem_crossref36": {
+      "n_sem_crossref36": 465,
+      "doenca": {
+        "Dengue": 108,
+        "Influenza": 45,
+        "Múltiplas": 16,
+        "COVID-19": 296
+      },
+      "doenca_pct": {
+        "Dengue": 23.2,
+        "Influenza": 9.7,
+        "Múltiplas": 3.4,
+        "COVID-19": 63.7
+      },
+      "doenca_com_36_para_comparar": {
+        "Dengue": 23.8,
+        "Influenza": 9.2,
+        "Múltiplas": 3.2,
+        "COVID-19": 63.9
+      },
+      "contrastes": {
+        "clima_dengue": {
+          "tabela_sem36": [
+            75,
+            33,
+            28,
+            329
+          ],
+          "p_bruto_sem36": 7.658092851203218e-37,
+          "tabela_completa": [
+            83,
+            36,
+            30,
+            352
+          ],
+          "p_bruto_completo": 2.2000163790129185e-40
+        },
+        "busca_influenza": {
+          "tabela_sem36": [
+            14,
+            31,
+            16,
+            404
+          ],
+          "p_bruto_sem36": 3.9794473139524585e-08,
+          "tabela_completa": [
+            14,
+            32,
+            18,
+            437
+          ],
+          "p_bruto_completo": 5.9406047951651146e-08
+        },
+        "mobilidade_covid": {
+          "tabela_sem36": [
+            48,
+            248,
+            5,
+            164
+          ],
+          "p_bruto_sem36": 5.964751128939312e-06,
+          "tabela_completa": [
+            48,
+            272,
+            5,
+            176
+          ],
+          "p_bruto_completo": 6.543986277365365e-06
+        }
+      },
+      "proporcoes_principais": {
+        "notif_pct": 59.1,
+        "clima_pct": 22.2,
+        "multifonte_pct": 34.2,
+        "deep_pct": 43.0,
+        "lead_time_pct": 2.4,
+        "temporal_validacao_n": 63,
+        "com_fonte_n": 345,
+        "referencia_completa": {
+          "notif_pct": 60.5,
+          "clima_pct": 22.6,
+          "multifonte_pct": 34.1,
+          "deep_pct": 42.7,
+          "lead_time_pct": 2.4
+        }
+      }
+    },
+    "11_objetivos_nucleo": {
+      "cache_openalex": "/home/hatch/workspace/your_files/openalex_core65_cache.json",
+      "preenchidos_65": 64,
+      "sem_objetivo": 1,
+      "totais_regra": {
+        "previsão": 47,
+        "monitoramento": 6,
+        "alerta": 7,
+        "classificação": 1,
+        "nowcasting": 3,
+        "": 1
+      },
+      "por_doenca_regra": {
+        "Dengue": {
+          "previsão": 30,
+          "alerta": 2,
+          "monitoramento": 3,
+          "nowcasting": 0,
+          "classificação": 1
+        },
+        "COVID-19": {
+          "previsão": 12,
+          "alerta": 1,
+          "monitoramento": 1,
+          "nowcasting": 0,
+          "classificação": 0
+        },
+        "Influenza": {
+          "previsão": 3,
+          "alerta": 1,
+          "monitoramento": 1,
+          "nowcasting": 3,
+          "classificação": 0
+        },
+        "Múltiplas": {
+          "previsão": 2,
+          "alerta": 3,
+          "monitoramento": 1,
+          "nowcasting": 0,
+          "classificação": 0
+        }
+      },
+      "divergencia_vs_monografia_tabela1": [
+        {
+          "doenca_objetivo": [
+            "COVID-19",
+            "monitoramento"
+          ],
+          "regra_titulo_resumo": 1,
+          "monografia_tabela1": 2,
+          "diferenca": -1
+        },
+        {
+          "doenca_objetivo": [
+            "Dengue",
+            "alerta"
+          ],
+          "regra_titulo_resumo": 2,
+          "monografia_tabela1": 7,
+          "diferenca": -5
+        },
+        {
+          "doenca_objetivo": [
+            "Dengue",
+            "previsão"
+          ],
+          "regra_titulo_resumo": 30,
+          "monografia_tabela1": 25,
+          "diferenca": 5
+        }
+      ],
+      "lacuna_residual": "A regra título+resumo reproduz exatamente nowcasting (3) e classificação (1) do núcleo, mas diverge em 6 estudos: 5 de dengue (previsão 30 vs 25; alerta 2 vs 7 na Tabela 1 da monografia) e 1 de COVID-19 (E48, sem objetivo pela regra, contado como monitoramento na monografia: monitoramento 6 vs 7). Os 5 de dengue são artigos de 'previsão/surto de dengue' ('outbreak prediction/forecasting') cujo enquadramento como alerta precoce só aparece no texto completo (objetivo declarado), não no título nem no resumo: os resumos mencionam 'early warning' apenas como motivação ('could serve as', 'can be used as', 'framework for future studies'), sem distinguir objetivo de previsão vs de alerta. E48 ('causality inference of public interest in restaurants and bars on daily COVID-19 cases', Google Trends) não cabe em nenhuma das 5 categorias por título/resumo; a monografia o contou como monitoramento, provavelmente pelo texto completo. Não é possível identificar QUAIS 5 de dengue sem ler o texto completo; atribuí-los por palpite fabricaria dados. Para o texto do artigo v8, valem os agregados da monografia (42/12/7/3/1 no núcleo; totais 425/30/37/6/3 em n=501); o CSV v8 traz o preenchimento por regra, com esta divergência registrada.",
+      "totais_objetivo_n501": {
+        "novos_436": {
+          "previsão": 383,
+          "monitoramento": 30,
+          "alerta": 18,
+          "nowcasting": 3,
+          "classificação": 2
+        },
+        "nucleo_monografia": {
+          "previsão": 42,
+          "alerta": 12,
+          "monitoramento": 7,
+          "nowcasting": 3,
+          "classificação": 1
+        },
+        "nucleo_regra_titulo_resumo": {
+          "previsão": 47,
+          "monitoramento": 6,
+          "alerta": 7,
+          "classificação": 1,
+          "nowcasting": 3,
+          "": 1
+        },
+        "total_501_com_nucleo_monografia": {
+          "previsão": 425,
+          "alerta": 30,
+          "monitoramento": 37,
+          "nowcasting": 6,
+          "classificação": 3
+        },
+        "total_501_com_nucleo_regra": {
+          "previsão": 430,
+          "alerta": 25,
+          "monitoramento": 36,
+          "nowcasting": 6,
+          "classificação": 3
+        }
+      },
+      "observacao_e33_e44": "E33 (dengue) e E44 (influenza) têm o mesmo título no CSV ('A comparative evaluation of multiple machine learning approaches for forecasting dengue outbreaks...', mesmos autores, 2025). Provavelmente são trabalhos companheiros (um por doença) ou erro de cópia do título no CSV; não alterado — registrado para conferência no texto completo.",
+      "detalhe_por_estudo": {
+        "E01": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E02": {
+          "valor": "monitoramento",
+          "regra": "titulo_monitor_surveillance",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E03": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E04": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E05": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E06": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E07": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E08": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E09": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E10": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E11": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": false
+        },
+        "E12": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E13": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E14": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E15": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E16": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E17": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E18": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": false
+        },
+        "E19": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E20": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E21": {
+          "valor": "classificação",
+          "regra": "titulo_diagnosis",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E22": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E23": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E24": {
+          "valor": "monitoramento",
+          "regra": "override_resumo",
+          "titulo_openalex": true,
+          "resumo_openalex": false
+        },
+        "E25": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E26": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E27": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E28": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E29": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E30": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E31": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E32": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E33": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E34": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E35": {
+          "valor": "monitoramento",
+          "regra": "titulo_monitor_surveillance",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E36": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E37": {
+          "valor": "nowcasting",
+          "regra": "titulo_nowcast",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E38": {
+          "valor": "nowcasting",
+          "regra": "override_resumo",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E39": {
+          "valor": "monitoramento",
+          "regra": "override_resumo",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E40": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E41": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E42": {
+          "valor": "monitoramento",
+          "regra": "titulo_monitor_surveillance",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E43": {
+          "valor": "nowcasting",
+          "regra": "override_resumo",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E44": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E45": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E46": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E47": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E48": {
+          "valor": "",
+          "regra": "sem_regra",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E49": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E50": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E51": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E52": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E53": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E54": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E55": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": false
+        },
+        "E56": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E57": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E58": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E59": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E60": {
+          "valor": "monitoramento",
+          "regra": "titulo_monitor_surveillance",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E61": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E62": {
+          "valor": "alerta",
+          "regra": "titulo_early_warning",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E63": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        },
+        "E64": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": false
+        },
+        "E65": {
+          "valor": "previsão",
+          "regra": "titulo_forecast_predict",
+          "titulo_openalex": true,
+          "resumo_openalex": true
+        }
+      }
+    },
+    "validacoes_cruzadas_monografia": {
+      "nucleo_tecnicas_csv_vs_monografia": {
+        "Estatístico": {
+          "csv": 32,
+          "monografia": 32,
+          "confere": true
+        },
+        "Random Forest": {
+          "csv": 32,
+          "monografia": 32,
+          "confere": true
+        },
+        "Outros métodos supervisionados": {
+          "csv": 26,
+          "monografia": 26,
+          "confere": true
+        },
+        "LSTM/GRU": {
+          "csv": 25,
+          "monografia": 25,
+          "confere": true
+        },
+        "Gradient boosting": {
+          "csv": 16,
+          "monografia": 16,
+          "confere": true
+        },
+        "Redes neurais rasas": {
+          "csv": 15,
+          "monografia": 15,
+          "confere": true
+        },
+        "SVM": {
+          "csv": 10,
+          "monografia": 10,
+          "confere": true
+        },
+        "Atenção": {
+          "csv": 7,
+          "monografia": 7,
+          "confere": true
+        },
+        "Ensembles": {
+          "csv": 7,
+          "monografia": 7,
+          "confere": true
+        },
+        "PLN": {
+          "csv": 7,
+          "monografia": 7,
+          "confere": true
+        },
+        "Híbridos": {
+          "csv": 5,
+          "monografia": 5,
+          "confere": true
+        },
+        "Transferência de aprendizado": {
+          "csv": 3,
+          "monografia": 3,
+          "confere": true
+        },
+        "CNN": {
+          "csv": 1,
+          "monografia": 1,
+          "confere": true
+        }
+      },
+      "nucleo_metricas_csv_vs_monografia": {
+        "RMSE": {
+          "csv": 46,
+          "monografia": 46,
+          "confere": true
+        },
+        "MAE": {
+          "csv": 22,
+          "monografia": 22,
+          "confere": true
+        },
+        "R²": {
+          "csv": 16,
+          "monografia": 16,
+          "confere": true
+        },
+        "Acurácia": {
+          "csv": 15,
+          "monografia": 15,
+          "confere": true
+        },
+        "MAPE": {
+          "csv": 12,
+          "monografia": 12,
+          "confere": true
+        },
+        "AUC-ROC": {
+          "csv": 9,
+          "monografia": 9,
+          "confere": true
+        },
+        "Lead time": {
+          "csv": 9,
+          "monografia": 9,
+          "confere": true
+        },
+        "F1": {
+          "csv": 8,
+          "monografia": 8,
+          "confere": true
+        },
+        "Sensibilidade": {
+          "csv": 7,
+          "monografia": 7,
+          "confere": true
+        },
+        "Especificidade": {
+          "csv": 3,
+          "monografia": 3,
+          "confere": true
+        },
+        "Precisão": {
+          "csv": 2,
+          "monografia": 2,
+          "confere": true
+        },
+        "CRPS": {
+          "csv": 1,
+          "monografia": 1,
+          "confere": true
+        }
+      },
+      "nucleo_fontes_digitais_nao_convencionais": {
+        "csv_busca_redes_mobilidade": 33,
+        "monografia_qp4": 33,
+        "confere": true,
+        "nota": "Definição primária (Busca, Redes sociais, Mobilidade, Sensor. remoto) dá 33 no núcleo, igual à monografia (§4.1.6: 7/33 com lead time vs 2/32) — valida a definição. Sem Sensor. remoto seriam 29 (os 4 estudos só com sensor remoto no núcleo: E01, E17, E22, E24)."
+      },
+      "panorama_anual": {
+        "por_ano": {
+          "2019": 12,
+          "2020": 50,
+          "2021": 106,
+          "2022": 86,
+          "2023": 69,
+          "2024": 48,
+          "2025": 67,
+          "2026": 63
+        },
+        "ano_2021": 106,
+        "ano_2022": 86,
+        "periodo_2019_2022_n": 254,
+        "periodo_2023_2026_n": 247,
+        "deep_2019_2022": [
+          87,
+          254,
+          34.3
+        ],
+        "deep_2023_2026": [
+          127,
+          247,
+          51.4
+        ],
+        "nota_v7": "v7 afirmou deep 33,1% (84/254) em 2019-2022 e 51,0% (126/247) em 2023-2026 — conferir contra os valores acima, calculados com ano normalizado (sufixos a/b/c removidos: E11 '2022b', E64 '2022a', CHEN '2025a/b/c')."
+      },
+      "random_forest": {
+        "nucleo_n": 32,
+        "nucleo_pct": 49.2,
+        "total_n": 69,
+        "total_pct": 13.8,
+        "nota_v7": "v7 afirmou RF 49,2% no núcleo e 13,6% (68) no total."
+      }
+    }
+  },
+  "tokens_nao_mapeados": {
+    "fontes": [],
+    "tecnicas": [],
+    "metricas": []
+  },
+  "numeros_chave_v8": {
+    "corpus": 501,
+    "novos": 436,
+    "texto_completo": 89,
+    "so_resumo": 412,
+    "declaram_validacao": 96,
+    "temporal": 70,
+    "ieee_total": 381,
+    "ieee_nativo": 345,
+    "ieee_via_crossref": 36,
+    "ieee_confirmados_resumo_v4": 355,
+    "prisma_identificados_unicos": 5092,
+    "prisma_triados": 2222,
+    "asia": 180,
+    "brasil": 31,
+    "latam_incl_brasil": 43,
+    "america_norte": 38,
+    "ensembles": 14,
+    "hibridos": 16,
+    "rmse": 112,
+    "lead_time": 12,
+    "maior_p_ajustado_holm_m7": 0.0015725360153742828,
+    "p_brutos": {
+      "clima_dengue": 2.2000163790129185e-40,
+      "busca_influenza": 5.9406047951651146e-08,
+      "mobilidade_covid": 6.543986277365365e-06,
+      "clima_dengue_asia": 5.160406944825877e-15,
+      "clima_dengue_brasil": 1.6120971772178427e-05,
+      "cv_classico_vs_profundo": 0.0015725360153742828,
+      "antecedencia_digital_vs_demais": 0.0007379175044426788
+    },
+    "p_ajustados": {
+      "clima_dengue": 1.540011465309043e-39,
+      "busca_influenza": 2.970302397582557e-07,
+      "mobilidade_covid": 2.617594510946146e-05,
+      "clima_dengue_asia": 3.0962441668955257e-14,
+      "clima_dengue_brasil": 4.836291531653528e-05,
+      "cv_classico_vs_profundo": 0.0015725360153742828,
+      "antecedencia_digital_vs_demais": 0.0014758350088853575
+    }
+  }
+}
