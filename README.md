@@ -2,7 +2,7 @@
 
 **Corpus corrente: 507 publicações. Pacote completo: `COTB2027_Dengue_suplemento_v12.zip` (39 arquivos).**
 
-No espelho anônimo, use **Download repository as ZIP**, extraia o repositório e depois extraia o pacote v11. Clicar diretamente em um arquivo ZIP no espelho pode exibir seu conteúdo binário. No GitHub, utilize o download do arquivo.
+No espelho anônimo, use **Download repository as ZIP**, extraia o repositório e depois extraia o pacote v12. Clicar diretamente em um arquivo ZIP no espelho pode exibir seu conteúdo binário. No GitHub, utilize o download do arquivo.
 
 ## Atualização editorial v12
 
