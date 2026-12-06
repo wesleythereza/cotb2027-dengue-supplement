@@ -24,7 +24,7 @@
         "SciELO/LILACS (SciELO)": 2
       },
       "por_origem": {
-        "monografia, Apêndice A/B": 65,
+        "extracao_previa, Apêndice A/B": 65,
         "v3 (redo PubMed/SciELO/IEEE/ACM)": 78,
         "v4 triagem por resumo (LILACS)": 3,
         "v4 triagem por resumo (absent26)": 10,
@@ -102,7 +102,7 @@
       "so_resumo_n": 412,
       "soma": 501,
       "texto_completo_por_origem": {
-        "monografia, Apêndice A/B": 65,
+        "extracao_previa, Apêndice A/B": 65,
         "v3 (redo PubMed/SciELO/IEEE/ACM)": 24
       },
       "so_resumo_por_origem": {
@@ -189,7 +189,7 @@
       }
     },
     "4_aq": {
-      "fonte": "/home/hatch/workspace/triagem_v4_work/monografia.txt",
+      "fonte": "/home/hatch/workspace/triagem_v4_work/extracao_previa.txt",
       "definicoes_quadro5": {
         "AQ1": "O estudo descreve claramente a fonte, o período e a granularidade dos dados?",
         "AQ2": "O algoritmo ou modelo é descrito de forma suficiente para permitir compreensão ou reprodução?",
@@ -230,7 +230,7 @@
       "nucleo_validacao_cruzada_aleatoria": 15,
       "cruzada_aleatoria_que_passam_aq3": 15,
       "definicao_aq3": "Há separação adequada entre dados de treino, validação e teste?",
-      "resolucao": "AQ3 (Quadro 5 da monografia) = 'Há separação adequada entre dados de treino, validação e teste?' — NÃO é 'usou validação cruzada aleatória' e NÃO é 'usou validação temporal'. É um julgamento de adequação da separação, feito sobre o texto completo. Por isso 62/65 é coerente com 15 estudos do núcleo usando validação cruzada aleatória: dos 15, todos os 15 passam AQ3 (a cruzada aleatória separa treino/teste, ainda que com risco de vazamento temporal — ressalva que a própria monografia faz no texto, sem reprovar AQ3 por isso). Os 3 que falham AQ3 são E02 (validacao 'Ausente'), E48 ('Ausente') e E10 ('Treino/teste'): os dois 'Ausente' não descrevem separação alguma, e E10 descreve partição simples treino/teste sem conjunto de validação, julgada inadequada. A definição original EXISTE nos dados (Quadro 5) e foi apenas omitida do artigo v7, que citou AQ3 sem defini-lo — daí a aparente contradição. Não é preciso redefinir AQ3; é preciso defini-lo no texto do artigo. Nota: E86, citado na avaliação, NÃO pertence ao núcleo (é do redo PubMed, validacao 'Aleatoria') e AQ1-AQ7 nunca foram avaliados nele; usá-lo contra o 62/65 é erro de categoria.",
+      "resolucao": "AQ3 (Quadro 5 da extracao_previa) = 'Há separação adequada entre dados de treino, validação e teste?' — NÃO é 'usou validação cruzada aleatória' e NÃO é 'usou validação temporal'. É um julgamento de adequação da separação, feito sobre o texto completo. Por isso 62/65 é coerente com 15 estudos do núcleo usando validação cruzada aleatória: dos 15, todos os 15 passam AQ3 (a cruzada aleatória separa treino/teste, ainda que com risco de vazamento temporal — ressalva que a própria extracao_previa faz no texto, sem reprovar AQ3 por isso). Os 3 que falham AQ3 são E02 (validacao 'Ausente'), E48 ('Ausente') e E10 ('Treino/teste'): os dois 'Ausente' não descrevem separação alguma, e E10 descreve partição simples treino/teste sem conjunto de validação, julgada inadequada. A definição original EXISTE nos dados (Quadro 5) e foi apenas omitida do artigo v7, que citou AQ3 sem defini-lo — daí a aparente contradição. Não é preciso redefinir AQ3; é preciso defini-lo no texto do artigo. Nota: E86, citado na avaliação, NÃO pertence ao núcleo (é do redo PubMed, validacao 'Aleatoria') e AQ1-AQ7 nunca foram avaliados nele; usá-lo contra o 62/65 é erro de categoria.",
       "aq_novos": "AQ1-AQ7 dos 436 novos NÃO existem nos dados: o CSV não tem colunas AQ e a avaliação parcial por resumo do v7 (AQ1 em 228, AQ2 em 293, AQ4 em 180) não é reproduzível a partir de nenhuma coluna do CSV — não há registro de como foi contada. Para v8, AQ dos novos fica pendente de leitura integral (trabalho futuro), sem número inventado."
     },
     "5_ieee": {
@@ -303,8 +303,8 @@
           "incluidos": 65,
           "excluidos_titulo_resumo": 118,
           "excluidos_texto_completo": 22,
-          "nota": "211 = 210 PubMed + 1 por vias complementares (relatório PubMed dez/2026); 205 triados — a diferença de 6 registros entre identificados e triados não é explicada nas fontes; 22 excluídos em texto completo = Apêndice C da monografia.",
-          "fonte_identificados": "monografia + relatorio_pubmed_dez2026.md"
+          "nota": "211 = 210 PubMed + 1 por vias complementares (relatório PubMed dez/2026); 205 triados — a diferença de 6 registros entre identificados e triados não é explicada nas fontes; 22 excluídos em texto completo = Apêndice C da extracao_previa.",
+          "fonte_identificados": "extracao_previa + relatorio_pubmed_dez2026.md"
         },
         "pubmed_redo": {
           "identificados": 2985,
@@ -1559,7 +1559,7 @@
           "item": "Tabela 3 — Híbridos",
           "v7": 27,
           "v8": 16,
-          "regra": "token 'Híbrido'/'Hibrido'. Definição do Quadro 7 da monografia: acoplamento de modelo compartimental (SIR/SIRD) a ML."
+          "regra": "token 'Híbrido'/'Hibrido'. Definição do Quadro 7 da extracao_previa: acoplamento de modelo compartimental (SIR/SIRD) a ML."
         },
         {
           "item": "Tabela 3 — Modelos estatísticos",
@@ -1669,7 +1669,7 @@
           ">=3 tecnicas": 130,
           "RF e GB": 36
         },
-        "conclusao": "Nenhuma regra por token reproduz Ensembles=30 ou Híbridos=27 do v7. Uma coincidência: |Ensemble ∪ Híbridos| = 30, exatamente o 'Ensembles 30' do v7 — sugere que o v7 somou as duas categorias numa linha (ou contou a união como ensembles). Para Híbridos=27 nenhuma regra testada chega perto (16 por token; 24 com Ensemble+Estatístico). Hipótese mais provável: a Tabela 3 do v7 foi gerada de um arquivo intermediário distinto do CSV final (o v4_stats.json citado nas pendências v4 não existe mais em /tmp). Os valores v8 (14 e 16) seguem os tokens do CSV final e a definição do Quadro 7 da monografia."
+        "conclusao": "Nenhuma regra por token reproduz Ensembles=30 ou Híbridos=27 do v7. Uma coincidência: |Ensemble ∪ Híbridos| = 30, exatamente o 'Ensembles 30' do v7 — sugere que o v7 somou as duas categorias numa linha (ou contou a união como ensembles). Para Híbridos=27 nenhuma regra testada chega perto (16 por token; 24 com Ensemble+Estatístico). Hipótese mais provável: a Tabela 3 do v7 foi gerada de um arquivo intermediário distinto do CSV final (o v4_stats.json citado nas pendências v4 não existe mais em /tmp). Os valores v8 (14 e 16) seguem os tokens do CSV final e a definição do Quadro 7 da extracao_previa."
       }
     },
     "9_testes_fisher_holm": {
@@ -2064,14 +2064,14 @@
           "classificação": 0
         }
       },
-      "divergencia_vs_monografia_tabela1": [
+      "divergencia_vs_extracao_previa_tabela1": [
         {
           "doenca_objetivo": [
             "COVID-19",
             "monitoramento"
           ],
           "regra_titulo_resumo": 1,
-          "monografia_tabela1": 2,
+          "extracao_previa_tabela1": 2,
           "diferenca": -1
         },
         {
@@ -2080,7 +2080,7 @@
             "alerta"
           ],
           "regra_titulo_resumo": 2,
-          "monografia_tabela1": 7,
+          "extracao_previa_tabela1": 7,
           "diferenca": -5
         },
         {
@@ -2089,11 +2089,11 @@
             "previsão"
           ],
           "regra_titulo_resumo": 30,
-          "monografia_tabela1": 25,
+          "extracao_previa_tabela1": 25,
           "diferenca": 5
         }
       ],
-      "lacuna_residual": "A regra título+resumo reproduz exatamente nowcasting (3) e classificação (1) do núcleo, mas diverge em 6 estudos: 5 de dengue (previsão 30 vs 25; alerta 2 vs 7 na Tabela 1 da monografia) e 1 de COVID-19 (E48, sem objetivo pela regra, contado como monitoramento na monografia: monitoramento 6 vs 7). Os 5 de dengue são artigos de 'previsão/surto de dengue' ('outbreak prediction/forecasting') cujo enquadramento como alerta precoce só aparece no texto completo (objetivo declarado), não no título nem no resumo: os resumos mencionam 'early warning' apenas como motivação ('could serve as', 'can be used as', 'framework for future studies'), sem distinguir objetivo de previsão vs de alerta. E48 ('causality inference of public interest in restaurants and bars on daily COVID-19 cases', Google Trends) não cabe em nenhuma das 5 categorias por título/resumo; a monografia o contou como monitoramento, provavelmente pelo texto completo. Não é possível identificar QUAIS 5 de dengue sem ler o texto completo; atribuí-los por palpite fabricaria dados. Para o texto do artigo v8, valem os agregados da monografia (42/12/7/3/1 no núcleo; totais 425/30/37/6/3 em n=501); o CSV v8 traz o preenchimento por regra, com esta divergência registrada.",
+      "lacuna_residual": "A regra título+resumo reproduz exatamente nowcasting (3) e classificação (1) do núcleo, mas diverge em 6 estudos: 5 de dengue (previsão 30 vs 25; alerta 2 vs 7 na Tabela 1 da extracao_previa) e 1 de COVID-19 (E48, sem objetivo pela regra, contado como monitoramento na extracao_previa: monitoramento 6 vs 7). Os 5 de dengue são artigos de 'previsão/surto de dengue' ('outbreak prediction/forecasting') cujo enquadramento como alerta precoce só aparece no texto completo (objetivo declarado), não no título nem no resumo: os resumos mencionam 'early warning' apenas como motivação ('could serve as', 'can be used as', 'framework for future studies'), sem distinguir objetivo de previsão vs de alerta. E48 ('causality inference of public interest in restaurants and bars on daily COVID-19 cases', Google Trends) não cabe em nenhuma das 5 categorias por título/resumo; a extracao_previa o contou como monitoramento, provavelmente pelo texto completo. Não é possível identificar QUAIS 5 de dengue sem ler o texto completo; atribuí-los por palpite fabricaria dados. Para o texto do artigo v8, valem os agregados da extracao_previa (42/12/7/3/1 no núcleo; totais 425/30/37/6/3 em n=501); o CSV v8 traz o preenchimento por regra, com esta divergência registrada.",
       "totais_objetivo_n501": {
         "novos_436": {
           "previsão": 383,
@@ -2102,7 +2102,7 @@
           "nowcasting": 3,
           "classificação": 2
         },
-        "nucleo_monografia": {
+        "nucleo_extracao_previa": {
           "previsão": 42,
           "alerta": 12,
           "monitoramento": 7,
@@ -2117,7 +2117,7 @@
           "nowcasting": 3,
           "": 1
         },
-        "total_501_com_nucleo_monografia": {
+        "total_501_com_nucleo_extracao_previa": {
           "previsão": 425,
           "alerta": 30,
           "monitoramento": 37,
@@ -2526,141 +2526,141 @@
         }
       }
     },
-    "validacoes_cruzadas_monografia": {
-      "nucleo_tecnicas_csv_vs_monografia": {
+    "validacoes_cruzadas_extracao_previa": {
+      "nucleo_tecnicas_csv_vs_extracao_previa": {
         "Estatístico": {
           "csv": 32,
-          "monografia": 32,
+          "extracao_previa": 32,
           "confere": true
         },
         "Random Forest": {
           "csv": 32,
-          "monografia": 32,
+          "extracao_previa": 32,
           "confere": true
         },
         "Outros métodos supervisionados": {
           "csv": 26,
-          "monografia": 26,
+          "extracao_previa": 26,
           "confere": true
         },
         "LSTM/GRU": {
           "csv": 25,
-          "monografia": 25,
+          "extracao_previa": 25,
           "confere": true
         },
         "Gradient boosting": {
           "csv": 16,
-          "monografia": 16,
+          "extracao_previa": 16,
           "confere": true
         },
         "Redes neurais rasas": {
           "csv": 15,
-          "monografia": 15,
+          "extracao_previa": 15,
           "confere": true
         },
         "SVM": {
           "csv": 10,
-          "monografia": 10,
+          "extracao_previa": 10,
           "confere": true
         },
         "Atenção": {
           "csv": 7,
-          "monografia": 7,
+          "extracao_previa": 7,
           "confere": true
         },
         "Ensembles": {
           "csv": 7,
-          "monografia": 7,
+          "extracao_previa": 7,
           "confere": true
         },
         "PLN": {
           "csv": 7,
-          "monografia": 7,
+          "extracao_previa": 7,
           "confere": true
         },
         "Híbridos": {
           "csv": 5,
-          "monografia": 5,
+          "extracao_previa": 5,
           "confere": true
         },
         "Transferência de aprendizado": {
           "csv": 3,
-          "monografia": 3,
+          "extracao_previa": 3,
           "confere": true
         },
         "CNN": {
           "csv": 1,
-          "monografia": 1,
+          "extracao_previa": 1,
           "confere": true
         }
       },
-      "nucleo_metricas_csv_vs_monografia": {
+      "nucleo_metricas_csv_vs_extracao_previa": {
         "RMSE": {
           "csv": 46,
-          "monografia": 46,
+          "extracao_previa": 46,
           "confere": true
         },
         "MAE": {
           "csv": 22,
-          "monografia": 22,
+          "extracao_previa": 22,
           "confere": true
         },
         "R²": {
           "csv": 16,
-          "monografia": 16,
+          "extracao_previa": 16,
           "confere": true
         },
         "Acurácia": {
           "csv": 15,
-          "monografia": 15,
+          "extracao_previa": 15,
           "confere": true
         },
         "MAPE": {
           "csv": 12,
-          "monografia": 12,
+          "extracao_previa": 12,
           "confere": true
         },
         "AUC-ROC": {
           "csv": 9,
-          "monografia": 9,
+          "extracao_previa": 9,
           "confere": true
         },
         "Lead time": {
           "csv": 9,
-          "monografia": 9,
+          "extracao_previa": 9,
           "confere": true
         },
         "F1": {
           "csv": 8,
-          "monografia": 8,
+          "extracao_previa": 8,
           "confere": true
         },
         "Sensibilidade": {
           "csv": 7,
-          "monografia": 7,
+          "extracao_previa": 7,
           "confere": true
         },
         "Especificidade": {
           "csv": 3,
-          "monografia": 3,
+          "extracao_previa": 3,
           "confere": true
         },
         "Precisão": {
           "csv": 2,
-          "monografia": 2,
+          "extracao_previa": 2,
           "confere": true
         },
         "CRPS": {
           "csv": 1,
-          "monografia": 1,
+          "extracao_previa": 1,
           "confere": true
         }
       },
       "nucleo_fontes_digitais_nao_convencionais": {
         "csv_busca_redes_mobilidade": 33,
-        "monografia_qp4": 33,
+        "extracao_previa_qp4": 33,
         "confere": true,
-        "nota": "Definição primária (Busca, Redes sociais, Mobilidade, Sensor. remoto) dá 33 no núcleo, igual à monografia (§4.1.6: 7/33 com lead time vs 2/32) — valida a definição. Sem Sensor. remoto seriam 29 (os 4 estudos só com sensor remoto no núcleo: E01, E17, E22, E24)."
+        "nota": "Definição primária (Busca, Redes sociais, Mobilidade, Sensor. remoto) dá 33 no núcleo, igual à extracao_previa (§4.1.6: 7/33 com lead time vs 2/32) — valida a definição. Sem Sensor. remoto seriam 29 (os 4 estudos só com sensor remoto no núcleo: E01, E17, E22, E24)."
       },
       "panorama_anual": {
         "por_ano": {

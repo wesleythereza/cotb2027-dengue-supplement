@@ -11,7 +11,7 @@ Lê os CSVs de triagem/extração em ~/workspace/your_files/ e gera:
 
 PRINCÍPIOS
   * Nenhum número de resultado é digitado: tudo é contado a partir dos CSVs
-    (ou do texto da monografia, para a grade AQ1-AQ7, que só existe lá).
+    (ou do texto da extracao_previa, para a grade AQ1-AQ7, que só existe lá).
   * Os números afirmados pelo artigo v7 aparecem SOMENTE no dicionário
     V7_AFIRMADO, rotulados como "afirmado no v7", usados exclusivamente
     para relatar divergências — nunca como entrada de nenhum cálculo.
@@ -169,7 +169,7 @@ CLASS_TEC = {"Estatístico", "Random Forest", "Gradient boosting", "SVM",
              "Outros métodos supervisionados", "Redes neurais rasas"}
 
 # Fontes digitais não convencionais (definição primária): busca, redes
-# sociais, mobilidade e sensoriamento remoto. Validada contra a monografia
+# sociais, mobilidade e sensoriamento remoto. Validada contra a extracao_previa
 # §4.1.6: no núcleo dá 33 estudos (7/33 vs 2/32 com lead time), exatamente
 # os números do texto completo. Esgoto/genômicos são testados como variantes
 # na análise de sensibilidade do teste de antecedência.
@@ -378,9 +378,9 @@ def main():
     out["itens"]["3_validacao_declarada"] = item3
 
     # ------------------------------------------------------------------
-    # 4. AQ — definições do Quadro 5 e escores do Quadro 10 (monografia)
+    # 4. AQ — definições do Quadro 5 e escores do Quadro 10 (extracao_previa)
     # ------------------------------------------------------------------
-    item4 = parse_aq(WORK / "monografia.txt", core)
+    item4 = parse_aq(WORK / "extracao_previa.txt", core)
     out["itens"]["4_aq"] = item4
     out["itens"]["5_ieee"] = ieee_section(v4)
     out["itens"]["6_prisma_tabela1"] = prisma_section()
@@ -389,7 +389,7 @@ def main():
     out["itens"]["9_testes_fisher_holm"] = testes_section(v4)
     out["itens"]["10_sensibilidade_sem_crossref36"] = sensibilidade_section(v4)
     out["itens"]["11_objetivos_nucleo"] = objetivo_section(v4, core)
-    out["itens"]["validacoes_cruzadas_monografia"] = validacoes_section(v4, core)
+    out["itens"]["validacoes_cruzadas_extracao_previa"] = validacoes_section(v4, core)
 
     # --- v8.2: AQ3 em dois critérios + reconciliação da verificação por resumo ---
     core65 = [r for r in v4 if r["_n"] <= 65]
@@ -476,13 +476,13 @@ def main():
 
 # ---------------------------------------------------------------------------
 # 4 (função). AQ: definições do Quadro 5 e escores por estudo do Quadro 10,
-# ambos extraídos do texto da monografia (única fonte existente).
+# ambos extraídos do texto da extracao_previa (única fonte existente).
 # ---------------------------------------------------------------------------
 
 def parse_aq(path, core):
     res = {"fonte": str(path)}
     if not path.exists():
-        res["lacuna"] = ("monografia.txt não encontrada; AQ1-AQ7 não podem ser "
+        res["lacuna"] = ("extracao_previa.txt não encontrada; AQ1-AQ7 não podem ser "
                          "verificados a partir dos CSVs, que não têm colunas AQ.")
         return res
     txt = path.read_text(encoding="utf-8", errors="replace")
@@ -535,14 +535,14 @@ def parse_aq(path, core):
         1 for e in cruzada_nucleo if escores[e]["AQ3"])
     res["definicao_aq3"] = definicoes.get("AQ3")
     res["resolucao"] = (
-        "AQ3 (Quadro 5 da monografia) = 'Há separação adequada entre dados de "
+        "AQ3 (Quadro 5 da extracao_previa) = 'Há separação adequada entre dados de "
         "treino, validação e teste?' — NÃO é 'usou validação cruzada aleatória' "
         "e NÃO é 'usou validação temporal'. É um julgamento de adequação da "
         "separação, feito sobre o texto completo. Por isso 62/65 é coerente "
         "com 15 estudos do núcleo usando validação cruzada aleatória: dos 15, "
         "todos os 15 passam AQ3 (a cruzada aleatória separa treino/teste, "
         "ainda que com risco de vazamento temporal — ressalva que a própria "
-        "monografia faz no texto, sem reprovar AQ3 por isso). Os 3 que falham "
+        "extracao_previa faz no texto, sem reprovar AQ3 por isso). Os 3 que falham "
         "AQ3 são E02 (validacao 'Ausente'), E48 ('Ausente') e E10 "
         "('Treino/teste'): os dois 'Ausente' não descrevem separação alguma, "
         "e E10 descreve partição simples treino/teste sem conjunto de "
@@ -691,8 +691,8 @@ def prisma_section():
                 "nota": ("211 = 210 PubMed + 1 por vias complementares (relatório "
                          "PubMed dez/2026); 205 triados — a diferença de 6 registros "
                          "entre identificados e triados não é explicada nas fontes; "
-                         "22 excluídos em texto completo = Apêndice C da monografia."),
-                "fonte_identificados": "monografia + relatorio_pubmed_dez2026.md",
+                         "22 excluídos em texto completo = Apêndice C da extracao_previa."),
+                "fonte_identificados": "extracao_previa + relatorio_pubmed_dez2026.md",
             },
             "pubmed_redo": {
                 "identificados": 2985, "triados": len(pm), "incluidos": 19,
@@ -1157,7 +1157,7 @@ def tabelas_section(v4):
             {"item": "Tabela 3 — Ensembles", "v7": 30, "v8": tab3["Ensembles"],
              "regra": "token 'Ensemble' em tecnicas. Nenhuma regra por token reproduz 30 (ver diagnostico_ensemble_hibrido)."},
             {"item": "Tabela 3 — Híbridos", "v7": 27, "v8": tab3["Híbridos"],
-             "regra": "token 'Híbrido'/'Hibrido'. Definição do Quadro 7 da monografia: acoplamento de modelo compartimental (SIR/SIRD) a ML."},
+             "regra": "token 'Híbrido'/'Hibrido'. Definição do Quadro 7 da extracao_previa: acoplamento de modelo compartimental (SIR/SIRD) a ML."},
             {"item": "Tabela 3 — Modelos estatísticos", "v7": 190, "v8": tab3["Estatístico"],
              "regra": "tokens Estatistico/Estatístico."},
             {"item": "Tabela 3 — LSTM/GRU", "v7": 154, "v8": tab3["LSTM/GRU"], "regra": "tokens LSTM/LSTM/GRU."},
@@ -1218,7 +1218,7 @@ def diagnostico_ensemble_hibrido(v4):
                       "intermediário distinto do CSV final (o v4_stats.json citado "
                       "nas pendências v4 não existe mais em /tmp). Os valores v8 "
                       "(14 e 16) seguem os tokens do CSV final e a definição do "
-                      "Quadro 7 da monografia."),
+                      "Quadro 7 da extracao_previa."),
     }
 
 
@@ -1510,9 +1510,9 @@ OBJETIVO_OVERRIDES = {
     "E39": "monitoramento", "E24": "monitoramento",
 }
 
-# Agregados da Tabela 1 da monografia (fonte externa de validação; não são
+# Agregados da Tabela 1 da extracao_previa (fonte externa de validação; não são
 # entrada do preenchimento — servem para medir a lacuna residual).
-MONOGRAFIA_OBJETIVO = {
+extracao_previa_OBJETIVO = {
     ("Dengue", "previsão"): 25, ("Dengue", "alerta"): 7,
     ("Dengue", "monitoramento"): 3, ("Dengue", "nowcasting"): 0,
     ("Dengue", "classificação"): 1,
@@ -1566,11 +1566,11 @@ def objetivo_section(v4, core):
             r["_objetivo_v8"] = r["objetivo"].strip()
     got = Counter((r["doenca"], preenchidos[r["id"]]["valor"]) for r in core)
     lacuna = []
-    for k, alvo in sorted(MONOGRAFIA_OBJETIVO.items()):
+    for k, alvo in sorted(extracao_previa_OBJETIVO.items()):
         g = got.get(k, 0)
         if g != alvo:
             lacuna.append({"doenca_objetivo": list(k), "regra_titulo_resumo": g,
-                           "monografia_tabela1": alvo, "diferenca": g - alvo})
+                           "extracao_previa_tabela1": alvo, "diferenca": g - alvo})
     sec = {
         "cache_openalex": str(cache_path) if cache else None,
         "preenchidos_65": sum(1 for v in preenchidos.values() if v["valor"]),
@@ -1580,13 +1580,13 @@ def objetivo_section(v4, core):
                                        ["previsão", "alerta", "monitoramento",
                                         "nowcasting", "classificação"]}
                              for d in DOENCAS},
-        "divergencia_vs_monografia_tabela1": lacuna,
+        "divergencia_vs_extracao_previa_tabela1": lacuna,
         "lacuna_residual": (
             "A regra título+resumo reproduz exatamente nowcasting (3) e "
             "classificação (1) do núcleo, mas diverge em 6 estudos: 5 de "
             "dengue (previsão 30 vs 25; alerta 2 vs 7 na Tabela 1 da "
-            "monografia) e 1 de COVID-19 (E48, sem objetivo pela regra, "
-            "contado como monitoramento na monografia: monitoramento 6 vs 7). "
+            "extracao_previa) e 1 de COVID-19 (E48, sem objetivo pela regra, "
+            "contado como monitoramento na extracao_previa: monitoramento 6 vs 7). "
             "Os 5 de dengue são artigos de 'previsão/surto de dengue' "
             "('outbreak prediction/forecasting') cujo enquadramento como "
             "alerta precoce só aparece no texto completo (objetivo declarado), "
@@ -1596,10 +1596,10 @@ def objetivo_section(v4, core):
             "previsão vs de alerta. E48 ('causality inference of public "
             "interest in restaurants and bars on daily COVID-19 cases', Google "
             "Trends) não cabe em nenhuma das 5 categorias por título/resumo; "
-            "a monografia o contou como monitoramento, provavelmente pelo texto "
+            "a extracao_previa o contou como monitoramento, provavelmente pelo texto "
             "completo. Não é possível identificar QUAIS 5 de dengue sem ler o "
             "texto completo; atribuí-los por palpite fabricaria dados. Para o "
-            "texto do artigo v8, valem os agregados da monografia (42/12/7/3/1 "
+            "texto do artigo v8, valem os agregados da extracao_previa (42/12/7/3/1 "
             "no núcleo; totais 425/30/37/6/3 em n=501); o CSV v8 traz o "
             "preenchimento por regra, com esta divergência registrada."
         ),
@@ -1615,7 +1615,7 @@ def objetivo_section(v4, core):
         "detalhe_por_estudo": preenchidos,
     }
     # Totais de objetivo em n=501: novos (normalizando 'previsao'->'previsão')
-    # + núcleo pelos agregados da monografia (autoridade) e, entre parênteses,
+    # + núcleo pelos agregados da extracao_previa (autoridade) e, entre parênteses,
     # pela regra título/resumo.
     novos_obj = Counter()
     for r in v4:
@@ -1623,14 +1623,14 @@ def objetivo_section(v4, core):
             o = (r["objetivo"].strip() or "").replace("previsao", "previsão")
             novos_obj[o] += 1
     mono_core = Counter()
-    for (d, o), n in MONOGRAFIA_OBJETIVO.items():
+    for (d, o), n in extracao_previa_OBJETIVO.items():
         mono_core[o] += n
     regra_core = Counter(v["valor"] for v in preenchidos.values())
     sec["totais_objetivo_n501"] = {
         "novos_436": dict(novos_obj),
-        "nucleo_monografia": dict(mono_core),
+        "nucleo_extracao_previa": dict(mono_core),
         "nucleo_regra_titulo_resumo": dict(regra_core),
-        "total_501_com_nucleo_monografia": {o: novos_obj.get(o, 0) + mono_core.get(o, 0)
+        "total_501_com_nucleo_extracao_previa": {o: novos_obj.get(o, 0) + mono_core.get(o, 0)
                                             for o in ["previsão", "alerta", "monitoramento",
                                                       "nowcasting", "classificação"]},
         "total_501_com_nucleo_regra": {o: novos_obj.get(o, 0) + regra_core.get(o, 0)
@@ -1641,7 +1641,7 @@ def objetivo_section(v4, core):
 
 
 # ---------------------------------------------------------------------------
-# Validações cruzadas contra a monografia (o CSV do núcleo deve reproduzir
+# Validações cruzadas contra a extracao_previa (o CSV do núcleo deve reproduzir
 # os agregados do texto completo) + panorama temporal
 # ---------------------------------------------------------------------------
 
@@ -1662,18 +1662,18 @@ def validacoes_section(v4, core):
     p1 = [r for r in v4 if r["_ano"] and 2019 <= r["_ano"] <= 2022]
     p2 = [r for r in v4 if r["_ano"] and 2023 <= r["_ano"] <= 2026]
     return {
-        "nucleo_tecnicas_csv_vs_monografia": {
-            t: {"csv": tec_core[t], "monografia": mono_tec[t],
+        "nucleo_tecnicas_csv_vs_extracao_previa": {
+            t: {"csv": tec_core[t], "extracao_previa": mono_tec[t],
                 "confere": tec_core[t] == mono_tec[t]} for t in mono_tec},
-        "nucleo_metricas_csv_vs_monografia": {
-            m: {"csv": met_core[m], "monografia": mono_met[m],
+        "nucleo_metricas_csv_vs_extracao_previa": {
+            m: {"csv": met_core[m], "extracao_previa": mono_met[m],
                 "confere": met_core[m] == mono_met[m]} for m in mono_met},
         "nucleo_fontes_digitais_nao_convencionais": {
             "csv_busca_redes_mobilidade": dig_core,
-            "monografia_qp4": 33,
+            "extracao_previa_qp4": 33,
             "confere": dig_core == 33,
             "nota": ("Definição primária (Busca, Redes sociais, Mobilidade, "
-                     "Sensor. remoto) dá 33 no núcleo, igual à monografia "
+                     "Sensor. remoto) dá 33 no núcleo, igual à extracao_previa "
                      "(§4.1.6: 7/33 com lead time vs 2/32) — valida a definição. "
                      "Sem Sensor. remoto seriam 29 (os 4 estudos só com sensor "
                      "remoto no núcleo: E01, E17, E22, E24)."),
