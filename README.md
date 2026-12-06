@@ -1,20 +1,26 @@
-# Material suplementar anônimo — versão 10
+# Material suplementar anônimo — versão 11
 
-**Versão corrente para avaliação: [COTB2027_Dengue_suplemento_v10.zip](COTB2027_Dengue_suplemento_v10.zip).** Baixe e extraia esse arquivo. Ele preserva a estrutura de pastas e inclui corpus, critérios, instrumentos, fontes das correções, matrizes e script de reprodução. Os arquivos soltos de versões anteriores na raiz são históricos e não representam os resultados correntes.
+**Corpus corrente: 507 publicações. Pacote completo: `COTB2027_Dengue_suplemento_v11.zip` (38 arquivos).**
 
-O ZIP contém `README.md` com instruções completas e `SHA256.json` para conferir a integridade dos arquivos internos. Execute `python recalculate.py` depois de extrair. O script usa apenas a biblioteca padrão do Python 3.
+No espelho anônimo, use **Download repository as ZIP**, extraia o repositório e depois extraia o pacote v11. Clicar diretamente em um arquivo ZIP no espelho pode exibir seu conteúdo binário. No GitHub, utilize o download do arquivo.
 
-## O que mudou
+## Alterações verificáveis
 
-- Correção de seis DOI e referências que continham números de página anexados; os 501 registros e resultados analíticos foram preservados.
-- Definições CI1–CI4, CE1–CE6, AQ1–AQ7 e dicionário de extração restaurados no pacote.
-- Logs com campo, antes/depois, fonte e razão; matrizes de citações, afirmações e trabalhos relacionados; resposta à reavaliação.
-- Cinco recodificações dirigidas da etapa anterior explicitadas entre nove registros com divergências de identidade, sem estimar taxa de erro geral.
-- Seis candidatos de exclusões automáticas documentados para decisão humana; nenhum inserido sem adjudicação.
-- Retirada de referências identificadoras da origem da pesquisa nos arquivos disponibilizados.
+- [Decisões e extração dos seis candidatos](decisoes_seis_candidatos_v11.csv): E506–E511 incluídos após leitura dos resumos integrais da editora, conforme regra autorizada pelo responsável. Nenhum desses seis aguarda decisão.
+- [Corpus corrente](corpus_v11.csv): 507 registros, preservando campo a campo os 501 anteriores.
+- [Comparação v10–v11](comparacao_v10_v11.csv): contagens e testes antes/depois.
+- No pacote completo: critérios, emenda retrospectiva, instrumento AQ, logs, matrizes bibliográficas e de afirmações, triagens, tabelas 2×2, script e manifesto SHA-256.
+
+ClimateSmart integra dengue, malária e leptospirose, por isso é incluído como Múltiplas. RMSE/SMAPE apresentados no resumo são de malária; SUS é usabilidade. Essas medidas são documentadas, sem atribuir desempenho à dengue. Os modelos com variáveis clínicas e desfechos agregados não são automaticamente prognóstico individual. Regularização em grafo não é rede neural em grafo.
+
+## Resultados e reprodução
+
+324 publicações de COVID-19, 119 de dengue, 46 de influenza e 18 de múltiplas doenças. Os contrastes clima–dengue, buscas–influenza e mobilidade–COVID-19 persistem após Holm e nas sensibilidades, inclusive sem os seis novos e sem ClimateSmart. Execute `python recalculate.py` dentro do pacote extraído: usa apenas Python 3 padrão, sem rede.
 
 ## Alcance
 
-Um avaliador humano, com apoio de IA; não houve discussão com segundo pesquisador humano nem dupla extração independente. A grade de qualidade é histórica e cobre 65 estudos; 436 não receberam AQ. Os estados de leitura são 89 textos completos e 412 resumos, herdados. As associações são exploratórias, com família definida após os dados. Não se demonstram superioridade preditiva, efetividade operacional ou prevalência de antecedência de alerta.
+Um avaliador humano com apoio de IA, sem segundo pesquisador humano ou dupla extração independente. As seis decisões seguem uma regra explicitada retrospectivamente pelo responsável; sua execução assistida não é uma segunda leitura humana independente. Há 89 estados herdados de leitura integral e 418 de resumo (412 herdados e seis novos). A grade AQ cobre somente os 65 iniciais, não os 442 adicionais.
 
-A versão curta foi apresentada como pôster e seus anais ainda não foram publicados, conforme informação do responsável. A contribuição ampliada é incremental; o recorte das três doenças já aparece em revisões anteriores. A decisão humana sobre candidatos e a validação final do manuscrito permanecem necessárias.
+Cobertura parcial em PubMed/SciELO, ACM via proxy e buscas sobrepostas impedem reivindicar exaustividade ou fluxo global deduplicado. Associações são exploratórias, com correção por conjunto de testes; não demonstram superioridade preditiva ou efetividade sanitária. A versão ampliada é incremental em relação à versão curta apresentada como pôster, cujos anais ainda não foram publicados conforme informado. O recorte multidoença já aparece em revisões anteriores.
+
+Arquivos v10/v8.2 e arquivos soltos antigos são **históricos**; não substituem o corpus e o pacote v11. A publicação deste material não constitui submissão ao evento.

@@ -1,0 +1,17 @@
+﻿indicador,v10,v11,diferenca,unidade
+Publicações,501,507,6,publicações
+Leitura integral,89,89,0,publicações
+Fontes oficiais,303,307,4,publicações
+Multifonte,171,172,1,publicações
+Fonte registrada,374,379,5,publicações
+Grupo neural operacional,212,214,2,publicações
+Validação registrada,96,96,0,publicações
+COVID-19,320,324,4,publicações
+Dengue,119,119,0,publicações
+Influenza,46,46,0,publicações
+Múltiplas,16,18,2,publicações
+climate_dengue p Holm m=5,1.1994554746967893e-38,1.3648013131546521e-38,1.6534583845786284e-39,p ajustado
+search_influenza p Holm m=5,2.376241918066047e-07,2.0367932629975842e-07,-3.394486550684627e-08,p ajustado
+mobility_covid p Holm m=5,3.516864510483214e-06,3.60548898151433e-06,8.8624471031116e-08,p ajustado
+random_nondeep_vs_deep p Holm m=5,0.002099830437438714,0.002099830437438714,0.0,p ajustado
+deep_late_vs_early p Holm m=5,0.00028050187965818343,0.0002194541348025841,-6.104774485559932e-05,p ajustado
