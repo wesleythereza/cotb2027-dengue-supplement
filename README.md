@@ -1,8 +1,12 @@
-# Material suplementar anônimo — versão 11
+# Material suplementar anônimo — versão 12
 
-**Corpus corrente: 507 publicações. Pacote completo: `COTB2027_Dengue_suplemento_v11.zip` (38 arquivos).**
+**Corpus corrente: 507 publicações. Pacote completo: `COTB2027_Dengue_suplemento_v12.zip` (39 arquivos).**
 
 No espelho anônimo, use **Download repository as ZIP**, extraia o repositório e depois extraia o pacote v11. Clicar diretamente em um arquivo ZIP no espelho pode exibir seu conteúdo binário. No GitHub, utilize o download do arquivo.
+
+## Atualização editorial v12
+
+Conclusão ampliada e referência 23 anonimizada adicionada ao artigo curto inicial, aceito e apresentado como pôster, aguardando os anais. Dados identificadores omitidos para avaliação cega; não há DOI inventado. As 22 referências anteriores foram preservadas. Dados e cálculos continuam na versão v11 (507 estudos); nenhuma mudança analítica nesta etapa.
 
 ## Alterações verificáveis
 
@@ -23,4 +27,4 @@ Um avaliador humano com apoio de IA, sem segundo pesquisador humano ou dupla ext
 
 Cobertura parcial em PubMed/SciELO, ACM via proxy e buscas sobrepostas impedem reivindicar exaustividade ou fluxo global deduplicado. Associações são exploratórias, com correção por conjunto de testes; não demonstram superioridade preditiva ou efetividade sanitária. A versão ampliada é incremental em relação à versão curta apresentada como pôster, cujos anais ainda não foram publicados conforme informado. O recorte multidoença já aparece em revisões anteriores.
 
-Arquivos v10/v8.2 e arquivos soltos antigos são **históricos**; não substituem o corpus e o pacote v11. A publicação deste material não constitui submissão ao evento.
+Arquivos v10/v8.2 e arquivos soltos antigos são **históricos**; não substituem o corpus v11 e o pacote v12. A publicação deste material não constitui submissão ao evento.
